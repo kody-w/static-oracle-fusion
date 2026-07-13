@@ -1,0 +1,496 @@
+{
+  "count": 20,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "614 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-13T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-13T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10007-WEST",
+      "Status": "Active",
+      "SupplierId": "ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+      "SupplierName": "Granite Orbit Bearings",
+      "SupplierNumber": "SUP-10007",
+      "SupplierSiteId": "09b73431-dd52-5664-ade7-17d5431c9e25",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/09b73431-dd52-5664-ade7-17d5431c9e25",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "607 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-10T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-10T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Meridian Grove Corporate",
+      "ProcurementBUId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10004-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "567ec713-b4f2-5db5-b128-a5decab82913",
+      "SupplierName": "Silver Fern Packaging",
+      "SupplierNumber": "SUP-10004",
+      "SupplierSiteId": "0e02410a-4751-510d-ac46-d2a8a2e68996",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/0e02410a-4751-510d-ac46-d2a8a2e68996",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "616 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-14T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-14T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10008-WEST",
+      "Status": "Active",
+      "SupplierId": "1b8bd0f2-f243-5e73-88c7-465589a327ea",
+      "SupplierName": "Willow Gauge Instruments",
+      "SupplierNumber": "SUP-10008",
+      "SupplierSiteId": "201c263c-85a7-597f-9846-d9be422e856c",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/201c263c-85a7-597f-9846-d9be422e856c",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "608 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-10T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-10T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10004-WEST",
+      "Status": "Active",
+      "SupplierId": "567ec713-b4f2-5db5-b128-a5decab82913",
+      "SupplierName": "Silver Fern Packaging",
+      "SupplierNumber": "SUP-10004",
+      "SupplierSiteId": "3493f3cc-491a-514c-8a92-6d9a51b6ec56",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/3493f3cc-491a-514c-8a92-6d9a51b6ec56",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "601 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-07T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-07T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Meridian Grove Corporate",
+      "ProcurementBUId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10001-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierNumber": "SUP-10001",
+      "SupplierSiteId": "3ba9d540-0266-5090-8117-9941d158eb5f",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/3ba9d540-0266-5090-8117-9941d158eb5f",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "603 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-08T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-08T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10002-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierNumber": "SUP-10002",
+      "SupplierSiteId": "46f6c6e7-6e38-555d-90f5-2db639edd937",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/46f6c6e7-6e38-555d-90f5-2db639edd937",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "615 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-14T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-14T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10008-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "1b8bd0f2-f243-5e73-88c7-465589a327ea",
+      "SupplierName": "Willow Gauge Instruments",
+      "SupplierNumber": "SUP-10008",
+      "SupplierSiteId": "502d6be2-cda7-5fa9-a78f-08d682fc315f",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/502d6be2-cda7-5fa9-a78f-08d682fc315f",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "620 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-18T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-18T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10012-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "033a41a1-a9bf-5c7d-8723-1c06577a529a",
+      "SupplierName": "Copper Glade MRO",
+      "SupplierNumber": "SUP-10012",
+      "SupplierSiteId": "63e515a9-fcbb-5067-a9b0-4933eb0cc534",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/63e515a9-fcbb-5067-a9b0-4933eb0cc534",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "606 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-09T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-09T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Meridian Grove Corporate",
+      "ProcurementBUId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10003-WEST",
+      "Status": "Active",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierNumber": "SUP-10003",
+      "SupplierSiteId": "834bc8bc-075e-5bc1-b768-9e531bd31eba",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/834bc8bc-075e-5bc1-b768-9e531bd31eba",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "605 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-09T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-09T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10003-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierNumber": "SUP-10003",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "611 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-12T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-12T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10006-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "80fe6063-bf7a-52bc-b679-1f0adaea46ee",
+      "SupplierName": "Harbor Lattice Electronics",
+      "SupplierNumber": "SUP-10006",
+      "SupplierSiteId": "94c144a7-ff05-58c0-88fd-17a07249189b",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/94c144a7-ff05-58c0-88fd-17a07249189b",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "618 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-16T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-16T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Meridian Grove Corporate",
+      "ProcurementBUId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10010-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "bd69a398-ca62-5c29-8cd4-4fe94160c59f",
+      "SupplierName": "Prairie Circuit Cooperative",
+      "SupplierNumber": "SUP-10010",
+      "SupplierSiteId": "9a540abe-7485-5ad8-820a-b80f69d41f35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/9a540abe-7485-5ad8-820a-b80f69d41f35",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "617 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-15T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-15T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10009-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "bb50cf34-21d9-51a4-9ac0-82f26c4928a3",
+      "SupplierName": "Redwood Process Controls",
+      "SupplierNumber": "SUP-10009",
+      "SupplierSiteId": "a6d3df0a-e873-57b6-99da-21e32d3f2cb8",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/a6d3df0a-e873-57b6-99da-21e32d3f2cb8",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "619 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-17T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-17T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10011-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "cfc0894f-3e56-519e-a9a4-378df8d6e617",
+      "SupplierName": "Alpine Pallet Studio",
+      "SupplierNumber": "SUP-10011",
+      "SupplierSiteId": "cb0a0aba-c6a7-5ced-ad50-4a799394225a",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/cb0a0aba-c6a7-5ced-ad50-4a799394225a",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "612 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-12T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-12T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Meridian Grove Corporate",
+      "ProcurementBUId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10006-WEST",
+      "Status": "Active",
+      "SupplierId": "80fe6063-bf7a-52bc-b679-1f0adaea46ee",
+      "SupplierName": "Harbor Lattice Electronics",
+      "SupplierNumber": "SUP-10006",
+      "SupplierSiteId": "cc6c29af-78b6-536b-b670-0227c2cd7acb",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/cc6c29af-78b6-536b-b670-0227c2cd7acb",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "613 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-13T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-13T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Meridian Grove Corporate",
+      "ProcurementBUId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10007-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+      "SupplierName": "Granite Orbit Bearings",
+      "SupplierNumber": "SUP-10007",
+      "SupplierSiteId": "cd259e87-3f3a-54f5-8772-c5462e0bd289",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/cd259e87-3f3a-54f5-8772-c5462e0bd289",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "610 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-11T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-11T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10005-WEST",
+      "Status": "Active",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierNumber": "SUP-10005",
+      "SupplierSiteId": "d0150128-061b-5084-93dc-91b18eab58b7",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/d0150128-061b-5084-93dc-91b18eab58b7",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "609 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-11T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-11T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10005-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierNumber": "SUP-10005",
+      "SupplierSiteId": "e0af3ea7-8969-553b-910e-88c47ff4a045",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/e0af3ea7-8969-553b-910e-88c47ff4a045",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "604 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-08T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-08T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10002-WEST",
+      "Status": "Active",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierNumber": "SUP-10002",
+      "SupplierSiteId": "ec614094-a6d8-5c3c-8daf-7a1fc3a67626",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/ec614094-a6d8-5c3c-8daf-7a1fc3a67626",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "602 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-07T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-07T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10001-WEST",
+      "Status": "Active",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierNumber": "SUP-10001",
+      "SupplierSiteId": "fa67279c-fc88-5517-8e58-36a80da29af9",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites/fa67279c-fc88-5517-8e58-36a80da29af9",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 20,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierSites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

@@ -1,0 +1,78 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-05T10:00:00.000Z",
+      "DeliverToLocationId": "448bf069-87f0-55d6-954c-352323bbfd6b",
+      "ItemDescription": "Shielded control cable, 100 ft",
+      "ItemNumber": "CBL-SH-100",
+      "LastUpdateDate": "2026-03-19T09:00:00.000Z",
+      "LineAmount": "2499.00",
+      "LineAmountMinor": 249900,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-30T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "21.000",
+      "Quantity": "21.000",
+      "RequisitionHeaderId": "4697d813-1f72-5bef-b71c-53bcbc80df8e",
+      "RequisitionLineId": "129925fd-8271-576f-9a2b-e0652ef0bd43",
+      "Status": "Ordered",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierSiteId": "46f6c6e7-6e38-555d-90f5-2db639edd937",
+      "UOMCode": "RL",
+      "UnitPrice": "119.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4697d813-1f72-5bef-b71c-53bcbc80df8e/child/lines/129925fd-8271-576f-9a2b-e0652ef0bd43",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-05T10:00:00.000Z",
+      "DeliverToLocationId": "448bf069-87f0-55d6-954c-352323bbfd6b",
+      "ItemDescription": "Thermal transfer labels, 4 inch",
+      "ItemNumber": "LBL-THM-4",
+      "LastUpdateDate": "2026-03-19T09:00:00.000Z",
+      "LineAmount": "611.20",
+      "LineAmountMinor": 61120,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-29T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "16.000",
+      "Quantity": "16.000",
+      "RequisitionHeaderId": "4697d813-1f72-5bef-b71c-53bcbc80df8e",
+      "RequisitionLineId": "8b9297f6-d20a-542d-9f50-1484f7a1bf33",
+      "Status": "Ordered",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierSiteId": "46f6c6e7-6e38-555d-90f5-2db639edd937",
+      "UOMCode": "RL",
+      "UnitPrice": "38.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4697d813-1f72-5bef-b71c-53bcbc80df8e/child/lines/8b9297f6-d20a-542d-9f50-1484f7a1bf33",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4697d813-1f72-5bef-b71c-53bcbc80df8e/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

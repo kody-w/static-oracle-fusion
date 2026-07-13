@@ -1,0 +1,109 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-02-26T11:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Shielded control cable, 100 ft",
+      "ItemNumber": "CBL-SH-100",
+      "LastUpdateDate": "2026-02-27T11:00:00.000Z",
+      "LineAmount": "2975.00",
+      "LineAmountMinor": 297500,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-22T09:00:00.000Z",
+      "OpenQuantity": "25.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "25.000",
+      "RequisitionHeaderId": "eb8d5da1-df4e-5d8f-8e54-12ba416c378a",
+      "RequisitionLineId": "1ea53eb1-81dd-5252-bc41-0b991805a721",
+      "Status": "Pending Approval",
+      "SupplierId": "ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+      "SupplierName": "Granite Orbit Bearings",
+      "SupplierSiteId": "cd259e87-3f3a-54f5-8772-c5462e0bd289",
+      "UOMCode": "RL",
+      "UnitPrice": "119.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/eb8d5da1-df4e-5d8f-8e54-12ba416c378a/child/lines/1ea53eb1-81dd-5252-bc41-0b991805a721",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-02-26T11:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "High-visibility safety vest",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-02-27T11:00:00.000Z",
+      "LineAmount": "500.50",
+      "LineAmountMinor": 50050,
+      "LineNumber": 3,
+      "NeedByDate": "2026-04-24T09:00:00.000Z",
+      "OpenQuantity": "35.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "35.000",
+      "RequisitionHeaderId": "eb8d5da1-df4e-5d8f-8e54-12ba416c378a",
+      "RequisitionLineId": "7decfb6b-c403-5796-903e-258cb646a5eb",
+      "Status": "Pending Approval",
+      "SupplierId": "ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+      "SupplierName": "Granite Orbit Bearings",
+      "SupplierSiteId": "cd259e87-3f3a-54f5-8772-c5462e0bd289",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/eb8d5da1-df4e-5d8f-8e54-12ba416c378a/child/lines/7decfb6b-c403-5796-903e-258cb646a5eb",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-02-26T11:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Pleated intake air filter",
+      "ItemNumber": "FLT-AIR-18",
+      "LastUpdateDate": "2026-02-27T11:00:00.000Z",
+      "LineAmount": "823.50",
+      "LineAmountMinor": 82350,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-23T09:00:00.000Z",
+      "OpenQuantity": "30.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "30.000",
+      "RequisitionHeaderId": "eb8d5da1-df4e-5d8f-8e54-12ba416c378a",
+      "RequisitionLineId": "80afc56e-056c-5b65-9620-0376152d2df1",
+      "Status": "Pending Approval",
+      "SupplierId": "ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+      "SupplierName": "Granite Orbit Bearings",
+      "SupplierSiteId": "cd259e87-3f3a-54f5-8772-c5462e0bd289",
+      "UOMCode": "EA",
+      "UnitPrice": "27.45",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/eb8d5da1-df4e-5d8f-8e54-12ba416c378a/child/lines/80afc56e-056c-5b65-9620-0376152d2df1",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/eb8d5da1-df4e-5d8f-8e54-12ba416c378a/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

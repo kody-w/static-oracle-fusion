@@ -1,0 +1,64 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "603 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-08T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-08T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10002-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierNumber": "SUP-10002",
+      "SupplierSiteId": "46f6c6e7-6e38-555d-90f5-2db639edd937",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f/child/sites/46f6c6e7-6e38-555d-90f5-2db639edd937",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "604 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-08T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-08T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10002-WEST",
+      "Status": "Active",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierNumber": "SUP-10002",
+      "SupplierSiteId": "ec614094-a6d8-5c3c-8daf-7a1fc3a67626",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f/child/sites/ec614094-a6d8-5c3c-8daf-7a1fc3a67626",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f/child/sites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

@@ -1,0 +1,116 @@
+{
+  "count": 5,
+  "hasMore": false,
+  "items": [
+    {
+      "ActiveFlag": true,
+      "AgentNumber": "PA-1005",
+      "ApprovalLimitMinor": 500000,
+      "BusinessUnit": "Industrial Systems",
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "CurrencyCode": "USD",
+      "DisplayName": "Sage Copper",
+      "Email": "sage.copper@meridiangrove.example",
+      "ProcurementAgentId": "46931878-687d-51c2-b907-360ea4d5d7a0",
+      "Role": "Accounts Payable Analyst",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/procurementAgents/46931878-687d-51c2-b907-360ea4d5d7a0",
+          "kind": "item",
+          "name": "procurementAgents",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "AgentNumber": "PA-1002",
+      "ApprovalLimitMinor": 2500000,
+      "BusinessUnit": "Industrial Systems",
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "CurrencyCode": "USD",
+      "DisplayName": "Morgan Vale",
+      "Email": "morgan.vale@meridiangrove.example",
+      "ProcurementAgentId": "74e3fb1c-1803-53b3-a02f-08d7ecb2a9d0",
+      "Role": "Senior Buyer",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/procurementAgents/74e3fb1c-1803-53b3-a02f-08d7ecb2a9d0",
+          "kind": "item",
+          "name": "procurementAgents",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "AgentNumber": "PA-1001",
+      "ApprovalLimitMinor": 5000000,
+      "BusinessUnit": "Meridian Grove Corporate",
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "CurrencyCode": "USD",
+      "DisplayName": "Avery Rowan",
+      "Email": "avery.rowan@meridiangrove.example",
+      "ProcurementAgentId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Role": "Procurement Manager",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/procurementAgents/75095205-db81-5c77-8692-985e7bec484d",
+          "kind": "item",
+          "name": "procurementAgents",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "AgentNumber": "PA-1003",
+      "ApprovalLimitMinor": 1000000,
+      "BusinessUnit": "Consumer Products",
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CurrencyCode": "USD",
+      "DisplayName": "Jules Harbor",
+      "Email": "jules.harbor@meridiangrove.example",
+      "ProcurementAgentId": "d3e1e0f8-dfce-51cd-805a-94d6b19aef8b",
+      "Role": "Buyer",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/procurementAgents/d3e1e0f8-dfce-51cd-805a-94d6b19aef8b",
+          "kind": "item",
+          "name": "procurementAgents",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "AgentNumber": "PA-1004",
+      "ApprovalLimitMinor": 750000,
+      "BusinessUnit": "Meridian Grove Corporate",
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "CurrencyCode": "USD",
+      "DisplayName": "Remy Field",
+      "Email": "remy.field@meridiangrove.example",
+      "ProcurementAgentId": "f6401f50-9fe4-5d20-b61a-06d2313160a8",
+      "Role": "Receiving Lead",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/procurementAgents/f6401f50-9fe4-5d20-b61a-06d2313160a8",
+          "kind": "item",
+          "name": "procurementAgents",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 5,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/procurementAgents",
+      "kind": "collection",
+      "name": "procurementAgents",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

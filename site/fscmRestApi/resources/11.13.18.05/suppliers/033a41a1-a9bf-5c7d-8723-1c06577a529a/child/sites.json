@@ -1,0 +1,40 @@
+{
+  "count": 1,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "620 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-18T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-18T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10012-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "033a41a1-a9bf-5c7d-8723-1c06577a529a",
+      "SupplierName": "Copper Glade MRO",
+      "SupplierNumber": "SUP-10012",
+      "SupplierSiteId": "63e515a9-fcbb-5067-a9b0-4933eb0cc534",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/033a41a1-a9bf-5c7d-8723-1c06577a529a/child/sites/63e515a9-fcbb-5067-a9b0-4933eb0cc534",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 1,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/033a41a1-a9bf-5c7d-8723-1c06577a529a/child/sites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

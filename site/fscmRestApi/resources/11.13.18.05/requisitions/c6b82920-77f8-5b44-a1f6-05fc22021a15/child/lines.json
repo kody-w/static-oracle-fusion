@@ -1,0 +1,78 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-02-27T12:00:00.000Z",
+      "DeliverToLocationId": "abffaba5-8c61-586f-916f-8737b7fd2f63",
+      "ItemDescription": "High-visibility safety vest",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-03-13T09:00:00.000Z",
+      "LineAmount": "457.60",
+      "LineAmountMinor": 45760,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-23T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "32.000",
+      "Quantity": "32.000",
+      "RequisitionHeaderId": "c6b82920-77f8-5b44-a1f6-05fc22021a15",
+      "RequisitionLineId": "3cd35aed-a150-584e-a53b-557a981372d0",
+      "Status": "Ordered",
+      "SupplierId": "1b8bd0f2-f243-5e73-88c7-465589a327ea",
+      "SupplierName": "Willow Gauge Instruments",
+      "SupplierSiteId": "502d6be2-cda7-5fa9-a78f-08d682fc315f",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/c6b82920-77f8-5b44-a1f6-05fc22021a15/child/lines/3cd35aed-a150-584e-a53b-557a981372d0",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-02-27T12:00:00.000Z",
+      "DeliverToLocationId": "abffaba5-8c61-586f-916f-8737b7fd2f63",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-03-13T09:00:00.000Z",
+      "LineAmount": "684.50",
+      "LineAmountMinor": 68450,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-24T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "37.000",
+      "Quantity": "37.000",
+      "RequisitionHeaderId": "c6b82920-77f8-5b44-a1f6-05fc22021a15",
+      "RequisitionLineId": "b35131ff-1db2-5e8a-a2b4-d65ef3d3747b",
+      "Status": "Ordered",
+      "SupplierId": "1b8bd0f2-f243-5e73-88c7-465589a327ea",
+      "SupplierName": "Willow Gauge Instruments",
+      "SupplierSiteId": "502d6be2-cda7-5fa9-a78f-08d682fc315f",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/c6b82920-77f8-5b44-a1f6-05fc22021a15/child/lines/b35131ff-1db2-5e8a-a2b4-d65ef3d3747b",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/c6b82920-77f8-5b44-a1f6-05fc22021a15/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

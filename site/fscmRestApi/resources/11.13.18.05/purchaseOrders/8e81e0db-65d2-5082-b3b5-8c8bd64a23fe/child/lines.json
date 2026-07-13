@@ -1,0 +1,106 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-03-20T10:00:00.000Z",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-04-04T09:00:00.000Z",
+      "LineAmount": "351.50",
+      "LineAmountMinor": 35150,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "9.500",
+      "OpenQuantity": "9.500",
+      "OrderedQuantity": "19.000",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "1197c51d-e64b-52af-a9a4-896b69020da7",
+      "ReceivedQuantity": "9.500",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "ffe833de-287f-5834-9207-2fb8db949750",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed for Receiving",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/8e81e0db-65d2-5082-b3b5-8c8bd64a23fe/child/lines/1197c51d-e64b-52af-a9a4-896b69020da7",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-20T10:00:00.000Z",
+      "ItemDescription": "Pleated intake air filter",
+      "ItemNumber": "FLT-AIR-18",
+      "LastUpdateDate": "2026-04-04T09:00:00.000Z",
+      "LineAmount": "356.85",
+      "LineAmountMinor": 35685,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "4.875",
+      "OpenQuantity": "8.125",
+      "OrderedQuantity": "13.000",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "b117c998-f080-5e0a-ba4b-045cdda6d51d",
+      "ReceivedQuantity": "6.500",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "5d9c6da5-4b48-50e1-ada6-5f97e7d75d3f",
+      "ReturnedQuantity": "1.625",
+      "Status": "Closed for Receiving",
+      "UOMCode": "EA",
+      "UnitPrice": "27.45",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/8e81e0db-65d2-5082-b3b5-8c8bd64a23fe/child/lines/b117c998-f080-5e0a-ba4b-045cdda6d51d",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-20T10:00:00.000Z",
+      "ItemDescription": "High-visibility safety vest",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-04-04T09:00:00.000Z",
+      "LineAmount": "228.80",
+      "LineAmountMinor": 22880,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "8.000",
+      "OpenQuantity": "8.000",
+      "OrderedQuantity": "16.000",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "ff4a04b4-88e3-572c-999c-2d4210bf3dca",
+      "ReceivedQuantity": "8.000",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "2e6e1929-228f-557b-8dd4-deb4f78c8795",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed for Receiving",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/8e81e0db-65d2-5082-b3b5-8c8bd64a23fe/child/lines/ff4a04b4-88e3-572c-999c-2d4210bf3dca",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/8e81e0db-65d2-5082-b3b5-8c8bd64a23fe/child/lines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

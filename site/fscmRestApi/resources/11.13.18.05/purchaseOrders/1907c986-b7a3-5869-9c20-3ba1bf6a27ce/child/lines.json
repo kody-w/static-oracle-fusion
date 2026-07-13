@@ -1,0 +1,106 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-22T09:00:00.000Z",
+      "ItemDescription": "Food-grade equipment lubricant",
+      "ItemNumber": "LUB-FG-4",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "1853.60",
+      "LineAmountMinor": 185360,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "14.000",
+      "OrderedQuantity": "14.000",
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "5c83b373-778c-5393-86a3-55506797c825",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "1a27edf0-6984-5676-b1f4-22520cca464f",
+      "ReturnedQuantity": "0.000",
+      "Status": "Canceled",
+      "UOMCode": "CA",
+      "UnitPrice": "132.40",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/1907c986-b7a3-5869-9c20-3ba1bf6a27ce/child/lines/5c83b373-778c-5393-86a3-55506797c825",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "INSTRUMENTS",
+      "CreationDate": "2026-03-22T09:00:00.000Z",
+      "ItemDescription": "Pressure gauge, 0-100 PSI",
+      "ItemNumber": "GAU-P100",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "778.80",
+      "LineAmountMinor": 77880,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "12.000",
+      "OrderedQuantity": "12.000",
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "61bc91e8-75ab-5694-8eb5-94edd55287b8",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "34b83bad-d654-5eda-a585-fb078c171568",
+      "ReturnedQuantity": "0.000",
+      "Status": "Canceled",
+      "UOMCode": "EA",
+      "UnitPrice": "64.90",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/1907c986-b7a3-5869-9c20-3ba1bf6a27ce/child/lines/61bc91e8-75ab-5694-8eb5-94edd55287b8",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-22T09:00:00.000Z",
+      "ItemDescription": "Sixteen-channel I/O controller",
+      "ItemNumber": "CTL-IO-16",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "2480.00",
+      "LineAmountMinor": 248000,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "10.000",
+      "OrderedQuantity": "10.000",
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "f53c676a-9e7a-516a-bf87-290e63207328",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "d145a0cd-cd98-59dc-a305-b9f42562c577",
+      "ReturnedQuantity": "0.000",
+      "Status": "Canceled",
+      "UOMCode": "EA",
+      "UnitPrice": "248.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/1907c986-b7a3-5869-9c20-3ba1bf6a27ce/child/lines/f53c676a-9e7a-516a-bf87-290e63207328",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/1907c986-b7a3-5869-9c20-3ba1bf6a27ce/child/lines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

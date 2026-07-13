@@ -1,0 +1,109 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-02-20T09:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-02-20T09:00:00.000Z",
+      "LineAmount": "222.00",
+      "LineAmountMinor": 22200,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-16T09:00:00.000Z",
+      "OpenQuantity": "12.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "12.000",
+      "RequisitionHeaderId": "85138cc7-2fcc-5c5b-8514-2f2f165365ca",
+      "RequisitionLineId": "9e8c1776-c2df-52c0-b8ff-01db791184da",
+      "Status": "Draft",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierSiteId": "3ba9d540-0266-5090-8117-9941d158eb5f",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/85138cc7-2fcc-5c5b-8514-2f2f165365ca/child/lines/9e8c1776-c2df-52c0-b8ff-01db791184da",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-02-20T09:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Industrial temperature sensor",
+      "ItemNumber": "SNS-TEMP-4",
+      "LastUpdateDate": "2026-02-20T09:00:00.000Z",
+      "LineAmount": "1908.50",
+      "LineAmountMinor": 190850,
+      "LineNumber": 3,
+      "NeedByDate": "2026-04-18T09:00:00.000Z",
+      "OpenQuantity": "22.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "22.000",
+      "RequisitionHeaderId": "85138cc7-2fcc-5c5b-8514-2f2f165365ca",
+      "RequisitionLineId": "ad3a87b3-75df-5435-bfcc-e0a98348d068",
+      "Status": "Draft",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierSiteId": "3ba9d540-0266-5090-8117-9941d158eb5f",
+      "UOMCode": "EA",
+      "UnitPrice": "86.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/85138cc7-2fcc-5c5b-8514-2f2f165365ca/child/lines/ad3a87b3-75df-5435-bfcc-e0a98348d068",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "FASTENERS",
+      "CreationDate": "2026-02-20T09:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "M8 stainless hex bolt, 30 mm",
+      "ItemNumber": "FST-M8-30",
+      "LastUpdateDate": "2026-02-20T09:00:00.000Z",
+      "LineAmount": "7.14",
+      "LineAmountMinor": 714,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-17T09:00:00.000Z",
+      "OpenQuantity": "17.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "17.000",
+      "RequisitionHeaderId": "85138cc7-2fcc-5c5b-8514-2f2f165365ca",
+      "RequisitionLineId": "adde8580-f0f2-5973-a7d7-04c664733078",
+      "Status": "Draft",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierSiteId": "3ba9d540-0266-5090-8117-9941d158eb5f",
+      "UOMCode": "EA",
+      "UnitPrice": "0.42",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/85138cc7-2fcc-5c5b-8514-2f2f165365ca/child/lines/adde8580-f0f2-5973-a7d7-04c664733078",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/85138cc7-2fcc-5c5b-8514-2f2f165365ca/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

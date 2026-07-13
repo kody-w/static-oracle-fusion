@@ -1,0 +1,78 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-01T10:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Double-wall shipping carton",
+      "ItemNumber": "PKG-CTN-M",
+      "LastUpdateDate": "2026-03-15T11:00:00.000Z",
+      "LineAmount": "39.95",
+      "LineAmountMinor": 3995,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-25T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "17.000",
+      "Quantity": "17.000",
+      "RequisitionHeaderId": "105989f4-46c0-5862-bff5-5e59d9e3eb44",
+      "RequisitionLineId": "5e0ba20c-4df7-5723-83dd-82eaaf32723d",
+      "Status": "Ordered",
+      "SupplierId": "bd69a398-ca62-5c29-8cd4-4fe94160c59f",
+      "SupplierName": "Prairie Circuit Cooperative",
+      "SupplierSiteId": "9a540abe-7485-5ad8-820a-b80f69d41f35",
+      "UOMCode": "EA",
+      "UnitPrice": "2.35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/105989f4-46c0-5862-bff5-5e59d9e3eb44/child/lines/5e0ba20c-4df7-5723-83dd-82eaaf32723d",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-01T10:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Cut-resistant work gloves",
+      "ItemNumber": "PPE-GLV-C5",
+      "LastUpdateDate": "2026-03-15T11:00:00.000Z",
+      "LineAmount": "246.40",
+      "LineAmountMinor": 24640,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-26T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "22.000",
+      "Quantity": "22.000",
+      "RequisitionHeaderId": "105989f4-46c0-5862-bff5-5e59d9e3eb44",
+      "RequisitionLineId": "81b8ad08-459e-547d-b024-7319aad08cde",
+      "Status": "Ordered",
+      "SupplierId": "bd69a398-ca62-5c29-8cd4-4fe94160c59f",
+      "SupplierName": "Prairie Circuit Cooperative",
+      "SupplierSiteId": "9a540abe-7485-5ad8-820a-b80f69d41f35",
+      "UOMCode": "PR",
+      "UnitPrice": "11.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/105989f4-46c0-5862-bff5-5e59d9e3eb44/child/lines/81b8ad08-459e-547d-b024-7319aad08cde",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/105989f4-46c0-5862-bff5-5e59d9e3eb44/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

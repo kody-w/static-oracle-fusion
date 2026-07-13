@@ -1,0 +1,109 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-08T09:00:00.000Z",
+      "DeliverToLocationId": "032a7ee5-41b7-58ed-945c-8abdc039b4eb",
+      "ItemDescription": "Double-wall shipping carton",
+      "ItemNumber": "PKG-CTN-M",
+      "LastUpdateDate": "2026-03-10T09:00:00.000Z",
+      "LineAmount": "30.55",
+      "LineAmountMinor": 3055,
+      "LineNumber": 2,
+      "NeedByDate": "2026-05-03T09:00:00.000Z",
+      "OpenQuantity": "13.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "13.000",
+      "RequisitionHeaderId": "edcfb703-9d5d-5112-9e55-26ccf59477ab",
+      "RequisitionLineId": "16ebc9e7-9a1f-5cf5-9f0e-82ce9ddfe238",
+      "Status": "Rejected",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierSiteId": "e0af3ea7-8969-553b-910e-88c47ff4a045",
+      "UOMCode": "EA",
+      "UnitPrice": "2.35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/edcfb703-9d5d-5112-9e55-26ccf59477ab/child/lines/16ebc9e7-9a1f-5cf5-9f0e-82ce9ddfe238",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-08T09:00:00.000Z",
+      "DeliverToLocationId": "032a7ee5-41b7-58ed-945c-8abdc039b4eb",
+      "ItemDescription": "Industrial temperature sensor",
+      "ItemNumber": "SNS-TEMP-4",
+      "LastUpdateDate": "2026-03-10T09:00:00.000Z",
+      "LineAmount": "3209.75",
+      "LineAmountMinor": 320975,
+      "LineNumber": 1,
+      "NeedByDate": "2026-05-02T09:00:00.000Z",
+      "OpenQuantity": "37.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "37.000",
+      "RequisitionHeaderId": "edcfb703-9d5d-5112-9e55-26ccf59477ab",
+      "RequisitionLineId": "24750188-38ca-510c-92aa-325006811452",
+      "Status": "Rejected",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierSiteId": "e0af3ea7-8969-553b-910e-88c47ff4a045",
+      "UOMCode": "EA",
+      "UnitPrice": "86.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/edcfb703-9d5d-5112-9e55-26ccf59477ab/child/lines/24750188-38ca-510c-92aa-325006811452",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-08T09:00:00.000Z",
+      "DeliverToLocationId": "032a7ee5-41b7-58ed-945c-8abdc039b4eb",
+      "ItemDescription": "Cut-resistant work gloves",
+      "ItemNumber": "PPE-GLV-C5",
+      "LastUpdateDate": "2026-03-10T09:00:00.000Z",
+      "LineAmount": "201.60",
+      "LineAmountMinor": 20160,
+      "LineNumber": 3,
+      "NeedByDate": "2026-05-04T09:00:00.000Z",
+      "OpenQuantity": "18.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "18.000",
+      "RequisitionHeaderId": "edcfb703-9d5d-5112-9e55-26ccf59477ab",
+      "RequisitionLineId": "c8de8e2c-d9b8-5b03-b8c1-2c5dbfef58d2",
+      "Status": "Rejected",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierSiteId": "e0af3ea7-8969-553b-910e-88c47ff4a045",
+      "UOMCode": "PR",
+      "UnitPrice": "11.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/edcfb703-9d5d-5112-9e55-26ccf59477ab/child/lines/c8de8e2c-d9b8-5b03-b8c1-2c5dbfef58d2",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/edcfb703-9d5d-5112-9e55-26ccf59477ab/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

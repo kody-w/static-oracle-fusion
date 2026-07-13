@@ -1,0 +1,40 @@
+{
+  "count": 1,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "617 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-15T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-15T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10009-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "bb50cf34-21d9-51a4-9ac0-82f26c4928a3",
+      "SupplierName": "Redwood Process Controls",
+      "SupplierNumber": "SUP-10009",
+      "SupplierSiteId": "a6d3df0a-e873-57b6-99da-21e32d3f2cb8",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/bb50cf34-21d9-51a4-9ac0-82f26c4928a3/child/sites/a6d3df0a-e873-57b6-99da-21e32d3f2cb8",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 1,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/bb50cf34-21d9-51a4-9ac0-82f26c4928a3/child/sites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

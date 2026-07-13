@@ -1,0 +1,76 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-17T10:00:00.000Z",
+      "ItemDescription": "Food-grade equipment lubricant",
+      "ItemNumber": "LUB-FG-4",
+      "LastUpdateDate": "2026-03-27T11:00:00.000Z",
+      "LineAmount": "4104.40",
+      "LineAmountMinor": 410440,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "15.500",
+      "OpenQuantity": "15.500",
+      "OrderedQuantity": "31.000",
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "0cfa90d5-a959-502f-8028-1ac093a3d5ad",
+      "ReceivedQuantity": "15.500",
+      "RequisitionHeaderId": "bd6eb961-d944-5828-a580-21f8174e4a86",
+      "RequisitionLineId": "f97c1bb4-f979-5726-bfcf-2389b1fce0ed",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "CA",
+      "UnitPrice": "132.40",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/9b024b38-cced-5e00-a8ca-aacda1c1b424/child/lines/0cfa90d5-a959-502f-8028-1ac093a3d5ad",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-17T10:00:00.000Z",
+      "ItemDescription": "Heat-treated standard pallet",
+      "ItemNumber": "PAL-STD-48",
+      "LastUpdateDate": "2026-03-27T11:00:00.000Z",
+      "LineAmount": "891.00",
+      "LineAmountMinor": 89100,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "18.000",
+      "OpenQuantity": "18.000",
+      "OrderedQuantity": "36.000",
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "9f6d77ba-6bcd-5b79-863e-1c3960b491f4",
+      "ReceivedQuantity": "18.000",
+      "RequisitionHeaderId": "bd6eb961-d944-5828-a580-21f8174e4a86",
+      "RequisitionLineId": "f74b160f-f2b8-50ff-9021-0464185c7fab",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "24.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/9b024b38-cced-5e00-a8ca-aacda1c1b424/child/lines/9f6d77ba-6bcd-5b79-863e-1c3960b491f4",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/9b024b38-cced-5e00-a8ca-aacda1c1b424/child/lines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

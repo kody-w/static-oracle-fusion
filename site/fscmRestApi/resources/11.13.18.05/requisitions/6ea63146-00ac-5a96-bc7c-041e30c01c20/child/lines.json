@@ -1,0 +1,78 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "FASTENERS",
+      "CreationDate": "2026-03-07T12:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "M8 stainless hex bolt, 30 mm",
+      "ItemNumber": "FST-M8-30",
+      "LastUpdateDate": "2026-03-09T09:00:00.000Z",
+      "LineAmount": "14.70",
+      "LineAmountMinor": 1470,
+      "LineNumber": 2,
+      "NeedByDate": "2026-05-02T09:00:00.000Z",
+      "OpenQuantity": "35.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "35.000",
+      "RequisitionHeaderId": "6ea63146-00ac-5a96-bc7c-041e30c01c20",
+      "RequisitionLineId": "4a7b45d4-eb59-53ac-a28a-745634be21c7",
+      "Status": "Rejected",
+      "SupplierId": "567ec713-b4f2-5db5-b128-a5decab82913",
+      "SupplierName": "Silver Fern Packaging",
+      "SupplierSiteId": "0e02410a-4751-510d-ac46-d2a8a2e68996",
+      "UOMCode": "EA",
+      "UnitPrice": "0.42",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/6ea63146-00ac-5a96-bc7c-041e30c01c20/child/lines/4a7b45d4-eb59-53ac-a28a-745634be21c7",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-03-07T12:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-03-09T09:00:00.000Z",
+      "LineAmount": "555.00",
+      "LineAmountMinor": 55500,
+      "LineNumber": 1,
+      "NeedByDate": "2026-05-01T09:00:00.000Z",
+      "OpenQuantity": "30.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "30.000",
+      "RequisitionHeaderId": "6ea63146-00ac-5a96-bc7c-041e30c01c20",
+      "RequisitionLineId": "769f60e0-3a8f-5a1a-b101-feb35c8ddae1",
+      "Status": "Rejected",
+      "SupplierId": "567ec713-b4f2-5db5-b128-a5decab82913",
+      "SupplierName": "Silver Fern Packaging",
+      "SupplierSiteId": "0e02410a-4751-510d-ac46-d2a8a2e68996",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/6ea63146-00ac-5a96-bc7c-041e30c01c20/child/lines/769f60e0-3a8f-5a1a-b101-feb35c8ddae1",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/6ea63146-00ac-5a96-bc7c-041e30c01c20/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

@@ -1,0 +1,106 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-18T11:00:00.000Z",
+      "ItemDescription": "A-section industrial drive belt",
+      "ItemNumber": "BLT-A42",
+      "LastUpdateDate": "2026-03-28T11:00:00.000Z",
+      "LineAmount": "134.80",
+      "LineAmountMinor": 13480,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "4.000",
+      "OpenQuantity": "4.000",
+      "OrderedQuantity": "8.000",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "575a32cb-0cfc-547c-9253-8f4017fb6b22",
+      "ReceivedQuantity": "4.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "82e8abe6-d1cc-5fd1-b9ca-e12645b3f1a7",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "16.85",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/33bf7a26-85f6-5d8d-b588-2f968e751a03/child/lines/575a32cb-0cfc-547c-9253-8f4017fb6b22",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-18T11:00:00.000Z",
+      "ItemDescription": "Dual-channel safety relay",
+      "ItemNumber": "RLY-SAFE-2",
+      "LastUpdateDate": "2026-03-28T11:00:00.000Z",
+      "LineAmount": "3841.20",
+      "LineAmountMinor": 384120,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "11.000",
+      "OpenQuantity": "11.000",
+      "OrderedQuantity": "22.000",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "840d8516-e913-5040-ba05-bb78a368065e",
+      "ReceivedQuantity": "11.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "a0753dc0-b7ba-5070-836d-aab09ac6be1b",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "174.60",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/33bf7a26-85f6-5d8d-b588-2f968e751a03/child/lines/840d8516-e913-5040-ba05-bb78a368065e",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-18T11:00:00.000Z",
+      "ItemDescription": "Thermal transfer labels, 4 inch",
+      "ItemNumber": "LBL-THM-4",
+      "LastUpdateDate": "2026-03-19T11:00:00.000Z",
+      "LineAmount": "420.20",
+      "LineAmountMinor": 42020,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "11.000",
+      "OrderedQuantity": "11.000",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "a1b5256c-6bc6-58f3-9256-e9c2a242f0c6",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "9e170b66-2460-5cf5-b3ed-c35949fd6822",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "RL",
+      "UnitPrice": "38.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/33bf7a26-85f6-5d8d-b588-2f968e751a03/child/lines/a1b5256c-6bc6-58f3-9256-e9c2a242f0c6",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/33bf7a26-85f6-5d8d-b588-2f968e751a03/child/lines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

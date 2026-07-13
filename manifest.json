@@ -1,0 +1,32 @@
+{
+  "name": "Static Procurement Cloud Lab",
+  "version": "1.0.0",
+  "description": "Independent deterministic Oracle Fusion Cloud Procurement REST compatibility simulator.",
+  "license": "MIT",
+  "compatibilityTarget": "Oracle Fusion Cloud Procurement REST APIs",
+  "compatibilityProfile": "public-docs-subset",
+  "apiVersion": "11.13.18.05",
+  "canonicalTenant": "https://erp.meridiangrove.example",
+  "epoch": "2026-04-06T09:00:00.000Z",
+  "runtime": {
+    "language": "vanilla ESM",
+    "entry": "site/twin-core.mjs",
+    "factories": ["createProcurementTwin", "createTwin"],
+    "dependencies": []
+  },
+  "build": {
+    "language": "Python standard library",
+    "entry": "build.py",
+    "source": "data/source.json",
+    "schema": "data/schema.json",
+    "seed": "data/seed.json",
+    "registry": "registry.json"
+  },
+  "site": {
+    "directory": "site",
+    "entry": "site/index.html",
+    "serviceWorker": false,
+    "telemetry": false,
+    "externalAssets": false
+  }
+}

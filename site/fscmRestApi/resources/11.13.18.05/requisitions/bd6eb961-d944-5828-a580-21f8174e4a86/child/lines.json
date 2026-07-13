@@ -1,0 +1,78 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-03T12:00:00.000Z",
+      "DeliverToLocationId": "97aae5d4-dbb9-50d0-9594-252d7a498dd1",
+      "ItemDescription": "Heat-treated standard pallet",
+      "ItemNumber": "PAL-STD-48",
+      "LastUpdateDate": "2026-03-17T10:00:00.000Z",
+      "LineAmount": "891.00",
+      "LineAmountMinor": 89100,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-28T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "36.000",
+      "Quantity": "36.000",
+      "RequisitionHeaderId": "bd6eb961-d944-5828-a580-21f8174e4a86",
+      "RequisitionLineId": "f74b160f-f2b8-50ff-9021-0464185c7fab",
+      "Status": "Ordered",
+      "SupplierId": "033a41a1-a9bf-5c7d-8723-1c06577a529a",
+      "SupplierName": "Copper Glade MRO",
+      "SupplierSiteId": "63e515a9-fcbb-5067-a9b0-4933eb0cc534",
+      "UOMCode": "EA",
+      "UnitPrice": "24.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/bd6eb961-d944-5828-a580-21f8174e4a86/child/lines/f74b160f-f2b8-50ff-9021-0464185c7fab",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-03T12:00:00.000Z",
+      "DeliverToLocationId": "97aae5d4-dbb9-50d0-9594-252d7a498dd1",
+      "ItemDescription": "Food-grade equipment lubricant",
+      "ItemNumber": "LUB-FG-4",
+      "LastUpdateDate": "2026-03-17T10:00:00.000Z",
+      "LineAmount": "4104.40",
+      "LineAmountMinor": 410440,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-27T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "31.000",
+      "Quantity": "31.000",
+      "RequisitionHeaderId": "bd6eb961-d944-5828-a580-21f8174e4a86",
+      "RequisitionLineId": "f97c1bb4-f979-5726-bfcf-2389b1fce0ed",
+      "Status": "Ordered",
+      "SupplierId": "033a41a1-a9bf-5c7d-8723-1c06577a529a",
+      "SupplierName": "Copper Glade MRO",
+      "SupplierSiteId": "63e515a9-fcbb-5067-a9b0-4933eb0cc534",
+      "UOMCode": "CA",
+      "UnitPrice": "132.40",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/bd6eb961-d944-5828-a580-21f8174e4a86/child/lines/f97c1bb4-f979-5726-bfcf-2389b1fce0ed",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/bd6eb961-d944-5828-a580-21f8174e4a86/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

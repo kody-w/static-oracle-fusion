@@ -1,0 +1,109 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-02-24T09:00:00.000Z",
+      "DeliverToLocationId": "dfde7c44-280f-5f44-80a2-88d918598797",
+      "ItemDescription": "Dual-channel safety relay",
+      "ItemNumber": "RLY-SAFE-2",
+      "LastUpdateDate": "2026-02-25T09:00:00.000Z",
+      "LineAmount": "2793.60",
+      "LineAmountMinor": 279360,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-21T09:00:00.000Z",
+      "OpenQuantity": "16.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "16.000",
+      "RequisitionHeaderId": "df5ce008-e633-5530-b2d6-43d65d19bf56",
+      "RequisitionLineId": "1c10bb80-3792-5432-8f39-657b7f4ac763",
+      "Status": "Pending Approval",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierSiteId": "e0af3ea7-8969-553b-910e-88c47ff4a045",
+      "UOMCode": "EA",
+      "UnitPrice": "174.60",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/df5ce008-e633-5530-b2d6-43d65d19bf56/child/lines/1c10bb80-3792-5432-8f39-657b7f4ac763",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-02-24T09:00:00.000Z",
+      "DeliverToLocationId": "dfde7c44-280f-5f44-80a2-88d918598797",
+      "ItemDescription": "A-section industrial drive belt",
+      "ItemNumber": "BLT-A42",
+      "LastUpdateDate": "2026-02-25T09:00:00.000Z",
+      "LineAmount": "353.85",
+      "LineAmountMinor": 35385,
+      "LineNumber": 3,
+      "NeedByDate": "2026-04-22T09:00:00.000Z",
+      "OpenQuantity": "21.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "21.000",
+      "RequisitionHeaderId": "df5ce008-e633-5530-b2d6-43d65d19bf56",
+      "RequisitionLineId": "3bef132b-f7b0-5d05-b125-aa76ce1e8d73",
+      "Status": "Pending Approval",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierSiteId": "e0af3ea7-8969-553b-910e-88c47ff4a045",
+      "UOMCode": "EA",
+      "UnitPrice": "16.85",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/df5ce008-e633-5530-b2d6-43d65d19bf56/child/lines/3bef132b-f7b0-5d05-b125-aa76ce1e8d73",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-02-24T09:00:00.000Z",
+      "DeliverToLocationId": "dfde7c44-280f-5f44-80a2-88d918598797",
+      "ItemDescription": "Heat-treated standard pallet",
+      "ItemNumber": "PAL-STD-48",
+      "LastUpdateDate": "2026-02-25T09:00:00.000Z",
+      "LineAmount": "990.00",
+      "LineAmountMinor": 99000,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-20T09:00:00.000Z",
+      "OpenQuantity": "40.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "40.000",
+      "RequisitionHeaderId": "df5ce008-e633-5530-b2d6-43d65d19bf56",
+      "RequisitionLineId": "40f53d4b-08ea-5293-a896-6b348ff238ee",
+      "Status": "Pending Approval",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierSiteId": "e0af3ea7-8969-553b-910e-88c47ff4a045",
+      "UOMCode": "EA",
+      "UnitPrice": "24.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/df5ce008-e633-5530-b2d6-43d65d19bf56/child/lines/40f53d4b-08ea-5293-a896-6b348ff238ee",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/df5ce008-e633-5530-b2d6-43d65d19bf56/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

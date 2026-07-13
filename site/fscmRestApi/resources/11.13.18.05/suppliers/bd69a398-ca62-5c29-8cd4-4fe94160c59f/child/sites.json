@@ -1,0 +1,40 @@
+{
+  "count": 1,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "618 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-16T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-16T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Meridian Grove Corporate",
+      "ProcurementBUId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10010-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "bd69a398-ca62-5c29-8cd4-4fe94160c59f",
+      "SupplierName": "Prairie Circuit Cooperative",
+      "SupplierNumber": "SUP-10010",
+      "SupplierSiteId": "9a540abe-7485-5ad8-820a-b80f69d41f35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/bd69a398-ca62-5c29-8cd4-4fe94160c59f/child/sites/9a540abe-7485-5ad8-820a-b80f69d41f35",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 1,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/bd69a398-ca62-5c29-8cd4-4fe94160c59f/child/sites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

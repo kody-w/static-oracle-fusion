@@ -1,0 +1,109 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-02T11:00:00.000Z",
+      "DeliverToLocationId": "73da603d-6276-54fa-8c7e-ae0c14d46493",
+      "ItemDescription": "Food-grade equipment lubricant",
+      "ItemNumber": "LUB-FG-4",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "4501.60",
+      "LineAmountMinor": 450160,
+      "LineNumber": 3,
+      "NeedByDate": "2026-04-28T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "34.000",
+      "Quantity": "34.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "1a27edf0-6984-5676-b1f4-22520cca464f",
+      "Status": "Ordered",
+      "SupplierId": "cfc0894f-3e56-519e-a9a4-378df8d6e617",
+      "SupplierName": "Alpine Pallet Studio",
+      "SupplierSiteId": "cb0a0aba-c6a7-5ced-ad50-4a799394225a",
+      "UOMCode": "CA",
+      "UnitPrice": "132.40",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4f7b8a11-ae5e-52ed-8d2c-3b06cf498962/child/lines/1a27edf0-6984-5676-b1f4-22520cca464f",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "INSTRUMENTS",
+      "CreationDate": "2026-03-02T11:00:00.000Z",
+      "DeliverToLocationId": "73da603d-6276-54fa-8c7e-ae0c14d46493",
+      "ItemDescription": "Pressure gauge, 0-100 PSI",
+      "ItemNumber": "GAU-P100",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "1882.10",
+      "LineAmountMinor": 188210,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-27T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "29.000",
+      "Quantity": "29.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "34b83bad-d654-5eda-a585-fb078c171568",
+      "Status": "Ordered",
+      "SupplierId": "cfc0894f-3e56-519e-a9a4-378df8d6e617",
+      "SupplierName": "Alpine Pallet Studio",
+      "SupplierSiteId": "cb0a0aba-c6a7-5ced-ad50-4a799394225a",
+      "UOMCode": "EA",
+      "UnitPrice": "64.90",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4f7b8a11-ae5e-52ed-8d2c-3b06cf498962/child/lines/34b83bad-d654-5eda-a585-fb078c171568",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-02T11:00:00.000Z",
+      "DeliverToLocationId": "73da603d-6276-54fa-8c7e-ae0c14d46493",
+      "ItemDescription": "Sixteen-channel I/O controller",
+      "ItemNumber": "CTL-IO-16",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "5952.00",
+      "LineAmountMinor": 595200,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-26T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "24.000",
+      "Quantity": "24.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "d145a0cd-cd98-59dc-a305-b9f42562c577",
+      "Status": "Ordered",
+      "SupplierId": "cfc0894f-3e56-519e-a9a4-378df8d6e617",
+      "SupplierName": "Alpine Pallet Studio",
+      "SupplierSiteId": "cb0a0aba-c6a7-5ced-ad50-4a799394225a",
+      "UOMCode": "EA",
+      "UnitPrice": "248.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4f7b8a11-ae5e-52ed-8d2c-3b06cf498962/child/lines/d145a0cd-cd98-59dc-a305-b9f42562c577",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4f7b8a11-ae5e-52ed-8d2c-3b06cf498962/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

@@ -1,0 +1,656 @@
+{
+  "count": 32,
+  "hasMore": false,
+  "items": [
+    {
+      "Amount": "259.00",
+      "AmountMinor": 25900,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4114-102-000",
+      "DistributionId": "028779c8-4bd4-5d64-9bbb-8bd2dd873aa2",
+      "DistributionNumber": 1,
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "b309884d-7bd4-5914-b898-6c67928f04b3",
+      "Quantity": "14.000",
+      "ScheduleId": "0290ee5d-bdca-5a85-b460-81e2daac4f7d",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/028779c8-4bd4-5d64-9bbb-8bd2dd873aa2",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "2480.00",
+      "AmountMinor": 248000,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4110-100-000",
+      "DistributionId": "24f5aa9f-ba7b-5efc-8619-4b2b1d0301ff",
+      "DistributionNumber": 1,
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "f53c676a-9e7a-516a-bf87-290e63207328",
+      "Quantity": "10.000",
+      "ScheduleId": "2d32ce42-1272-5ee5-a8d4-f2b6004ed83d",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/24f5aa9f-ba7b-5efc-8619-4b2b1d0301ff",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "18.80",
+      "AmountMinor": 1880,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4108-102-000",
+      "DistributionId": "2fdca78d-6757-561c-ade0-00f55ffe55bd",
+      "DistributionNumber": 1,
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "2ba367d1-9b64-5289-80db-8208b8b37a89",
+      "Quantity": "8.000",
+      "ScheduleId": "e360fb57-adb5-5039-ab28-80ebbe203da5",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/2fdca78d-6757-561c-ade0-00f55ffe55bd",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "2499.00",
+      "AmountMinor": 249900,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4113-101-000",
+      "DistributionId": "34def4d3-ba15-5e0e-a890-a7746fc804fe",
+      "DistributionNumber": 1,
+      "POHeaderId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "POLineId": "12231d54-a54d-5279-83d7-a890eb520986",
+      "Quantity": "21.000",
+      "ScheduleId": "3f1cf71e-1bb3-5a35-8eff-40c0e7a6e546",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/34def4d3-ba15-5e0e-a890-a7746fc804fe",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "778.80",
+      "AmountMinor": 77880,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4110-101-000",
+      "DistributionId": "3ce209d4-e4b3-5015-92ab-41e871b64371",
+      "DistributionNumber": 1,
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "61bc91e8-75ab-5694-8eb5-94edd55287b8",
+      "Quantity": "12.000",
+      "ScheduleId": "2a5c3af5-25b8-527a-a848-c6787960d5b1",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/3ce209d4-e4b3-5015-92ab-41e871b64371",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "457.60",
+      "AmountMinor": 45760,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4107-100-000",
+      "DistributionId": "44ad4d6b-cf5d-5fa6-920c-82ebc3db85cf",
+      "DistributionNumber": 1,
+      "POHeaderId": "46786848-04a5-5d26-9b28-c4d2aec42508",
+      "POLineId": "58b7dbe4-9b37-59e4-bd7b-3e99f764c9ab",
+      "Quantity": "32.000",
+      "ScheduleId": "79ff2c46-2427-5581-a827-09c0cc1e6bf0",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/44ad4d6b-cf5d-5fa6-920c-82ebc3db85cf",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "2793.60",
+      "AmountMinor": 279360,
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "ChargeAccount": "01-4112-100-000",
+      "DistributionId": "4c99ff21-5dbb-5c49-be35-b08b15a63f9b",
+      "DistributionNumber": 1,
+      "POHeaderId": "ceca2783-7770-5f5d-993d-207638ae0e3a",
+      "POLineId": "a4337bc9-20a1-5d93-b257-283a2d5e3709",
+      "Quantity": "16.000",
+      "ScheduleId": "8643238e-ed3c-5a20-81c1-42a73161eb3f",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/4c99ff21-5dbb-5c49-be35-b08b15a63f9b",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "1853.60",
+      "AmountMinor": 185360,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4110-102-000",
+      "DistributionId": "575afbeb-ab98-57c2-8158-8b2f8a648b12",
+      "DistributionNumber": 1,
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "5c83b373-778c-5393-86a3-55506797c825",
+      "Quantity": "14.000",
+      "ScheduleId": "8e8f62a6-ea1c-5748-a672-4ea1df71b491",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/575afbeb-ab98-57c2-8158-8b2f8a648b12",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "420.20",
+      "AmountMinor": 42020,
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "ChargeAccount": "01-4112-102-000",
+      "DistributionId": "5b2339ac-a1ed-598c-82dc-8f17ac223806",
+      "DistributionNumber": 1,
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "a1b5256c-6bc6-58f3-9256-e9c2a242f0c6",
+      "Quantity": "11.000",
+      "ScheduleId": "81ccbf3d-1e61-5b1f-bb41-1da03da1cd2b",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/5b2339ac-a1ed-598c-82dc-8f17ac223806",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "351.50",
+      "AmountMinor": 35150,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4114-102-000",
+      "DistributionId": "5bf0c23d-fba4-5bd4-abd2-1c1955a2a78b",
+      "DistributionNumber": 1,
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "1197c51d-e64b-52af-a9a4-896b69020da7",
+      "Quantity": "19.000",
+      "ScheduleId": "08fadab5-9663-56b6-8b64-1bc788305d76",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/5bf0c23d-fba4-5bd4-abd2-1c1955a2a78b",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "9.66",
+      "AmountMinor": 966,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4108-100-000",
+      "DistributionId": "63c0730d-a665-5d27-9bbe-dd2b70a8ef07",
+      "DistributionNumber": 1,
+      "POHeaderId": "0c1af675-da0c-5fdc-bf39-b64bd68a466e",
+      "POLineId": "a5009517-2d04-5848-86a6-0cc429f277a1",
+      "Quantity": "23.000",
+      "ScheduleId": "24904b3c-09ac-5569-9bcf-2c236f874b70",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/63c0730d-a665-5d27-9bbe-dd2b70a8ef07",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "134.80",
+      "AmountMinor": 13480,
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "ChargeAccount": "01-4112-101-000",
+      "DistributionId": "66282a18-16c7-5e6a-8dd4-9c80a3c2a5a3",
+      "DistributionNumber": 1,
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "575a32cb-0cfc-547c-9253-8f4017fb6b22",
+      "Quantity": "8.000",
+      "ScheduleId": "2d06d42b-8900-5adb-955a-a16801feeb4c",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/66282a18-16c7-5e6a-8dd4-9c80a3c2a5a3",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "6.72",
+      "AmountMinor": 672,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4108-100-000",
+      "DistributionId": "66295b66-7b90-5dae-b787-4708cb253560",
+      "DistributionNumber": 1,
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "c7ab4ecc-ea94-545d-bf42-62aab50c561b",
+      "Quantity": "16.000",
+      "ScheduleId": "83b87211-cb47-55df-84df-3e82dda18899",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/66295b66-7b90-5dae-b787-4708cb253560",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "520.50",
+      "AmountMinor": 52050,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4108-101-000",
+      "DistributionId": "6e4a67de-278e-5c73-9c82-beaa357d458a",
+      "DistributionNumber": 1,
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "3eb5509a-bcb9-5344-b038-391edbfca4ac",
+      "Quantity": "6.000",
+      "ScheduleId": "832ffaf5-1ad5-5676-a1e2-c73ca7f85885",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/6e4a67de-278e-5c73-9c82-beaa357d458a",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "101.10",
+      "AmountMinor": 10110,
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "ChargeAccount": "01-4112-101-000",
+      "DistributionId": "740ff4bc-f5df-5778-bc10-a0f9a9b91ea8",
+      "DistributionNumber": 1,
+      "POHeaderId": "ceca2783-7770-5f5d-993d-207638ae0e3a",
+      "POLineId": "e04a4750-7da9-52ab-9758-52c02c361d02",
+      "Quantity": "6.000",
+      "ScheduleId": "29ab4a52-e7fa-5786-9d5d-3aa55c6a84f5",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/740ff4bc-f5df-5778-bc10-a0f9a9b91ea8",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "356.85",
+      "AmountMinor": 35685,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4114-100-000",
+      "DistributionId": "741b707a-8272-5674-89d6-f0823b849015",
+      "DistributionNumber": 1,
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "b117c998-f080-5e0a-ba4b-045cdda6d51d",
+      "Quantity": "13.000",
+      "ScheduleId": "531d0a81-0d49-51cb-a9f2-ac739bdc473c",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/741b707a-8272-5674-89d6-f0823b849015",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "228.80",
+      "AmountMinor": 22880,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4114-101-000",
+      "DistributionId": "76585f2a-4fa6-5caa-b7e2-65a877155e92",
+      "DistributionNumber": 1,
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "ff4a04b4-88e3-572c-999c-2d4210bf3dca",
+      "Quantity": "16.000",
+      "ScheduleId": "1b69a633-23d8-5ffd-85ff-e867a5fc3494",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/76585f2a-4fa6-5caa-b7e2-65a877155e92",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "891.00",
+      "AmountMinor": 89100,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4111-101-000",
+      "DistributionId": "7a3a3e0d-634f-55d7-8d62-53e1e0976597",
+      "DistributionNumber": 1,
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "9f6d77ba-6bcd-5b79-863e-1c3960b491f4",
+      "Quantity": "36.000",
+      "ScheduleId": "e788b98e-3bf8-5633-b4d6-4b3acc6e7b16",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/7a3a3e0d-634f-55d7-8d62-53e1e0976597",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "684.50",
+      "AmountMinor": 68450,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4107-101-000",
+      "DistributionId": "898291af-6eb0-50b0-9617-18718af65b5f",
+      "DistributionNumber": 1,
+      "POHeaderId": "46786848-04a5-5d26-9b28-c4d2aec42508",
+      "POLineId": "ea1d8bd4-1e72-5bdc-bafe-c04307559811",
+      "Quantity": "37.000",
+      "ScheduleId": "710e66d3-1093-5bb3-b108-6966ad5ad99e",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/898291af-6eb0-50b0-9617-18718af65b5f",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "611.20",
+      "AmountMinor": 61120,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4113-100-000",
+      "DistributionId": "9225fe96-4bf1-5a15-aa81-796d2e64714b",
+      "DistributionNumber": 1,
+      "POHeaderId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "POLineId": "c9fb4765-b19f-5ec1-8a3d-d0f24739eefb",
+      "Quantity": "16.000",
+      "ScheduleId": "6729b948-b8a4-52dc-b421-7624d9e0db23",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/9225fe96-4bf1-5a15-aa81-796d2e64714b",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "274.50",
+      "AmountMinor": 27450,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4114-100-000",
+      "DistributionId": "9faa812f-7dcd-5dc2-abcd-42b73e652ed6",
+      "DistributionNumber": 1,
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "ef894b2b-f227-593e-8bf5-20b8bfc85e26",
+      "Quantity": "10.000",
+      "ScheduleId": "31acb852-1fac-518f-81d0-4e1b2ac5e56f",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/9faa812f-7dcd-5dc2-abcd-42b73e652ed6",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "3472.00",
+      "AmountMinor": 347200,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4110-100-000",
+      "DistributionId": "acdbe415-ee39-58b5-b55f-2afc61a99327",
+      "DistributionNumber": 1,
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "POLineId": "cf7d433f-d3af-5482-957d-d829a6b34e47",
+      "Quantity": "14.000",
+      "ScheduleId": "c23acc42-829b-527b-88df-6d50a2048adb",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/acdbe415-ee39-58b5-b55f-2afc61a99327",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "305.60",
+      "AmountMinor": 30560,
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "ChargeAccount": "01-4112-102-000",
+      "DistributionId": "b504aa67-830b-5d9c-821c-8c726b86eae4",
+      "DistributionNumber": 1,
+      "POHeaderId": "ceca2783-7770-5f5d-993d-207638ae0e3a",
+      "POLineId": "41b6557f-d650-5cd8-bb9a-bb9d1f357467",
+      "Quantity": "8.000",
+      "ScheduleId": "035e98ab-ff8e-536d-bbde-a563bdebd4e7",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/b504aa67-830b-5d9c-821c-8c726b86eae4",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "780.75",
+      "AmountMinor": 78075,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4108-101-000",
+      "DistributionId": "b7361d54-9893-5798-ab58-915561702ba6",
+      "DistributionNumber": 1,
+      "POHeaderId": "0c1af675-da0c-5fdc-bf39-b64bd68a466e",
+      "POLineId": "4f3228cd-9b3e-54dc-8608-a0109ae55e82",
+      "Quantity": "9.000",
+      "ScheduleId": "b5d998f5-7192-594a-a5a2-066f2fd325a9",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/b7361d54-9893-5798-ab58-915561702ba6",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "39.95",
+      "AmountMinor": 3995,
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "ChargeAccount": "01-4109-100-000",
+      "DistributionId": "ba4c67c3-198c-51c1-accb-3810e96cf4a8",
+      "DistributionNumber": 1,
+      "POHeaderId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "POLineId": "16998cb5-f720-57fe-83ab-b0559c05301f",
+      "Quantity": "17.000",
+      "ScheduleId": "161e986e-b2c8-5b09-afb8-b96168f66ea8",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/ba4c67c3-198c-51c1-accb-3810e96cf4a8",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "2648.00",
+      "AmountMinor": 264800,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4110-102-000",
+      "DistributionId": "bcf1eab0-7cdc-5e54-853b-1e0dd7aee3c5",
+      "DistributionNumber": 1,
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "POLineId": "f48207ff-6e2a-5f07-b6a7-649c6d14367e",
+      "Quantity": "20.000",
+      "ScheduleId": "16c0bcc5-16d2-5698-ad89-ba5929008217",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/bcf1eab0-7cdc-5e54-853b-1e0dd7aee3c5",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "246.40",
+      "AmountMinor": 24640,
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "ChargeAccount": "01-4109-101-000",
+      "DistributionId": "c5358ef2-6208-5bbe-8b9c-aa58f211a5e6",
+      "DistributionNumber": 1,
+      "POHeaderId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "POLineId": "60916202-04f7-5fb3-96e7-8538adf3ae07",
+      "Quantity": "22.000",
+      "ScheduleId": "6cb7b693-d30a-5d4e-8b25-e37928a5b907",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/c5358ef2-6208-5bbe-8b9c-aa58f211a5e6",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "28.20",
+      "AmountMinor": 2820,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4108-102-000",
+      "DistributionId": "c8d2a7b8-22da-5c08-b189-35d1f641219b",
+      "DistributionNumber": 1,
+      "POHeaderId": "0c1af675-da0c-5fdc-bf39-b64bd68a466e",
+      "POLineId": "3b18cef9-f4b6-53ca-972e-00c28e2aef8e",
+      "Quantity": "12.000",
+      "ScheduleId": "2f7e87d0-8782-5f5e-bbfa-962edf15ca4e",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/c8d2a7b8-22da-5c08-b189-35d1f641219b",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "1103.30",
+      "AmountMinor": 110330,
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "ChargeAccount": "01-4110-101-000",
+      "DistributionId": "ce0eb8e0-11a1-52d0-906f-33a0478df630",
+      "DistributionNumber": 1,
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "POLineId": "62c1187d-03ab-5fff-9430-ea31d81098f1",
+      "Quantity": "17.000",
+      "ScheduleId": "a320b3df-8d43-52fa-b85a-8f2d655459b8",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/ce0eb8e0-11a1-52d0-906f-33a0478df630",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "171.60",
+      "AmountMinor": 17160,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4114-101-000",
+      "DistributionId": "e00a2e77-d379-566c-9cd3-d3b97b9dbab7",
+      "DistributionNumber": 1,
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "482d6e1c-a40e-54ed-9f71-4180ea3f0595",
+      "Quantity": "12.000",
+      "ScheduleId": "000ed372-62da-50d7-b065-cfc931bb5d16",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/e00a2e77-d379-566c-9cd3-d3b97b9dbab7",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "4104.40",
+      "AmountMinor": 410440,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4111-100-000",
+      "DistributionId": "ee5d9a31-fbac-5428-9818-3113e293677d",
+      "DistributionNumber": 1,
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "0cfa90d5-a959-502f-8028-1ac093a3d5ad",
+      "Quantity": "31.000",
+      "ScheduleId": "2b7fd9fe-9b5f-5db7-b0d3-83a1e1dfcf29",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/ee5d9a31-fbac-5428-9818-3113e293677d",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Amount": "3841.20",
+      "AmountMinor": 384120,
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "ChargeAccount": "01-4112-100-000",
+      "DistributionId": "fd914694-4d7a-56ce-8b18-192b419de044",
+      "DistributionNumber": 1,
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "840d8516-e913-5040-ba05-bb78a368065e",
+      "Quantity": "22.000",
+      "ScheduleId": "93871558-9298-58aa-b1d8-fb196ccd2734",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions/fd914694-4d7a-56ce-8b18-192b419de044",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 32,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderDistributions",
+      "kind": "collection",
+      "name": "purchaseOrderDistributions",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

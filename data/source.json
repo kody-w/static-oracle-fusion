@@ -1,0 +1,76 @@
+{
+  "profile": "oracle-fusion-procurement-public-docs-subset",
+  "epoch": "2026-04-06T09:00:00.000Z",
+  "namespace": "92b31b6e-b710-4b47-a065-62af48510d8d",
+  "tenant": {
+    "name": "Meridian Grove Manufacturing",
+    "url": "https://erp.meridiangrove.example",
+    "currency": "USD",
+    "language": "en-US",
+    "timeZone": "UTC",
+    "address": "100 Example Foundry Way, Columbus, OH 43215",
+    "supportEmail": "procurement-lab@meridiangrove.example",
+    "supportPhone": "+1-202-555-0100"
+  },
+  "businessUnits": [
+    {"key": "corporate", "code": "MGM_CORP", "name": "Meridian Grove Corporate"},
+    {"key": "industrial", "code": "MGM_IND", "name": "Industrial Systems"},
+    {"key": "consumer", "code": "MGM_CON", "name": "Consumer Products"}
+  ],
+  "agents": [
+    {"key": "avery-rowan", "number": "PA-1001", "displayName": "Avery Rowan", "email": "avery.rowan@meridiangrove.example", "businessUnitKey": "corporate", "role": "Procurement Manager", "approvalLimitMinor": 5000000},
+    {"key": "morgan-vale", "number": "PA-1002", "displayName": "Morgan Vale", "email": "morgan.vale@meridiangrove.example", "businessUnitKey": "industrial", "role": "Senior Buyer", "approvalLimitMinor": 2500000},
+    {"key": "jules-harbor", "number": "PA-1003", "displayName": "Jules Harbor", "email": "jules.harbor@meridiangrove.example", "businessUnitKey": "consumer", "role": "Buyer", "approvalLimitMinor": 1000000},
+    {"key": "remy-field", "number": "PA-1004", "displayName": "Remy Field", "email": "remy.field@meridiangrove.example", "businessUnitKey": "corporate", "role": "Receiving Lead", "approvalLimitMinor": 750000},
+    {"key": "sage-copper", "number": "PA-1005", "displayName": "Sage Copper", "email": "sage.copper@meridiangrove.example", "businessUnitKey": "industrial", "role": "Accounts Payable Analyst", "approvalLimitMinor": 500000}
+  ],
+  "inventoryOrganizations": [
+    {"key": "ohio", "code": "MGM-OH1", "name": "Ohio Assembly Inventory", "businessUnitKey": "industrial"},
+    {"key": "oregon", "code": "MGM-OR1", "name": "Oregon Components Inventory", "businessUnitKey": "industrial"},
+    {"key": "texas", "code": "MGM-TX1", "name": "Texas Consumer Inventory", "businessUnitKey": "consumer"},
+    {"key": "nevada", "code": "MGM-NV1", "name": "Nevada Distribution Inventory", "businessUnitKey": "corporate"}
+  ],
+  "locations": [
+    {"key": "oh-dock-a", "code": "OH-DOCK-A", "name": "Ohio Receiving Dock A", "inventoryOrganizationKey": "ohio", "address": "200 Example Assembly Rd, Columbus, OH 43215"},
+    {"key": "oh-dock-b", "code": "OH-DOCK-B", "name": "Ohio Receiving Dock B", "inventoryOrganizationKey": "ohio", "address": "202 Example Assembly Rd, Columbus, OH 43215"},
+    {"key": "oh-tool", "code": "OH-TOOL", "name": "Ohio Tool Crib", "inventoryOrganizationKey": "ohio", "address": "204 Example Assembly Rd, Columbus, OH 43215"},
+    {"key": "or-dock", "code": "OR-DOCK", "name": "Oregon Receiving Dock", "inventoryOrganizationKey": "oregon", "address": "300 Example Timber Ave, Portland, OR 97204"},
+    {"key": "or-lab", "code": "OR-LAB", "name": "Oregon Materials Lab", "inventoryOrganizationKey": "oregon", "address": "302 Example Timber Ave, Portland, OR 97204"},
+    {"key": "tx-dock", "code": "TX-DOCK", "name": "Texas Receiving Dock", "inventoryOrganizationKey": "texas", "address": "400 Example Market St, Austin, TX 78701"},
+    {"key": "tx-line", "code": "TX-LINE", "name": "Texas Packaging Line", "inventoryOrganizationKey": "texas", "address": "402 Example Market St, Austin, TX 78701"},
+    {"key": "nv-dock", "code": "NV-DOCK", "name": "Nevada Receiving Dock", "inventoryOrganizationKey": "nevada", "address": "500 Example Basin Blvd, Reno, NV 89501"},
+    {"key": "nv-warehouse", "code": "NV-WH", "name": "Nevada Finished Goods Warehouse", "inventoryOrganizationKey": "nevada", "address": "502 Example Basin Blvd, Reno, NV 89501"},
+    {"key": "hq-office", "code": "HQ-OFFICE", "name": "Corporate Procurement Office", "inventoryOrganizationKey": "nevada", "address": "100 Example Foundry Way, Columbus, OH 43215"}
+  ],
+  "suppliers": [
+    {"key": "blue-cairn", "number": "SUP-10001", "name": "Blue Cairn Industrial Supply", "country": "US", "currency": "USD", "email": "orders@bluecairn.example", "phone": "+1-202-555-0111"},
+    {"key": "cedar-arc", "number": "SUP-10002", "name": "Cedar Arc Components", "country": "US", "currency": "USD", "email": "sales@cedararc.example", "phone": "+1-202-555-0112"},
+    {"key": "northstar-fastener", "number": "SUP-10003", "name": "Northstar Fastener Works", "country": "US", "currency": "USD", "email": "orders@northstarfastener.example", "phone": "+1-202-555-0113"},
+    {"key": "silver-fern", "number": "SUP-10004", "name": "Silver Fern Packaging", "country": "US", "currency": "USD", "email": "fulfillment@silverfernpack.example", "phone": "+1-202-555-0114"},
+    {"key": "ember-ridge", "number": "SUP-10005", "name": "Ember Ridge Safety", "country": "US", "currency": "USD", "email": "service@emberridgesafety.example", "phone": "+1-202-555-0115"},
+    {"key": "harbor-lattice", "number": "SUP-10006", "name": "Harbor Lattice Electronics", "country": "US", "currency": "USD", "email": "orders@harborlattice.example", "phone": "+1-202-555-0116"},
+    {"key": "granite-orbit", "number": "SUP-10007", "name": "Granite Orbit Bearings", "country": "US", "currency": "USD", "email": "sales@graniteorbit.example", "phone": "+1-202-555-0117"},
+    {"key": "willow-gauge", "number": "SUP-10008", "name": "Willow Gauge Instruments", "country": "US", "currency": "USD", "email": "orders@willowgauge.example", "phone": "+1-202-555-0118"},
+    {"key": "redwood-process", "number": "SUP-10009", "name": "Redwood Process Controls", "country": "US", "currency": "USD", "email": "service@redwoodprocess.example", "phone": "+1-202-555-0119"},
+    {"key": "prairie-circuit", "number": "SUP-10010", "name": "Prairie Circuit Cooperative", "country": "US", "currency": "USD", "email": "sales@prairiecircuit.example", "phone": "+1-202-555-0120"},
+    {"key": "alpine-pallet", "number": "SUP-10011", "name": "Alpine Pallet Studio", "country": "US", "currency": "USD", "email": "orders@alpinepallet.example", "phone": "+1-202-555-0121"},
+    {"key": "copper-glade", "number": "SUP-10012", "name": "Copper Glade MRO", "country": "US", "currency": "USD", "email": "service@copperglade.example", "phone": "+1-202-555-0122"}
+  ],
+  "items": [
+    {"key": "bearing-6205", "number": "BRG-6205", "description": "Sealed radial bearing 6205", "category": "BEARINGS", "uom": "EA", "unitPrice": "18.50"},
+    {"key": "fastener-m8", "number": "FST-M8-30", "description": "M8 stainless hex bolt, 30 mm", "category": "FASTENERS", "uom": "EA", "unitPrice": "0.42"},
+    {"key": "sensor-temp", "number": "SNS-TEMP-4", "description": "Industrial temperature sensor", "category": "ELECTRICAL", "uom": "EA", "unitPrice": "86.75"},
+    {"key": "carton-medium", "number": "PKG-CTN-M", "description": "Double-wall shipping carton", "category": "PACKAGING", "uom": "EA", "unitPrice": "2.35"},
+    {"key": "glove-cut", "number": "PPE-GLV-C5", "description": "Cut-resistant work gloves", "category": "SAFETY", "uom": "PR", "unitPrice": "11.20"},
+    {"key": "controller-io", "number": "CTL-IO-16", "description": "Sixteen-channel I/O controller", "category": "ELECTRICAL", "uom": "EA", "unitPrice": "248.00"},
+    {"key": "gauge-pressure", "number": "GAU-P100", "description": "Pressure gauge, 0-100 PSI", "category": "INSTRUMENTS", "uom": "EA", "unitPrice": "64.90"},
+    {"key": "lubricant-food", "number": "LUB-FG-4", "description": "Food-grade equipment lubricant", "category": "MRO", "uom": "CA", "unitPrice": "132.40"},
+    {"key": "pallet-standard", "number": "PAL-STD-48", "description": "Heat-treated standard pallet", "category": "PACKAGING", "uom": "EA", "unitPrice": "24.75"},
+    {"key": "relay-safety", "number": "RLY-SAFE-2", "description": "Dual-channel safety relay", "category": "ELECTRICAL", "uom": "EA", "unitPrice": "174.60"},
+    {"key": "belt-a42", "number": "BLT-A42", "description": "A-section industrial drive belt", "category": "MRO", "uom": "EA", "unitPrice": "16.85"},
+    {"key": "label-thermal", "number": "LBL-THM-4", "description": "Thermal transfer labels, 4 inch", "category": "PACKAGING", "uom": "RL", "unitPrice": "38.20"},
+    {"key": "cable-shielded", "number": "CBL-SH-100", "description": "Shielded control cable, 100 ft", "category": "ELECTRICAL", "uom": "RL", "unitPrice": "119.00"},
+    {"key": "filter-air", "number": "FLT-AIR-18", "description": "Pleated intake air filter", "category": "MRO", "uom": "EA", "unitPrice": "27.45"},
+    {"key": "vest-hi-vis", "number": "PPE-VEST-HV", "description": "High-visibility safety vest", "category": "SAFETY", "uom": "EA", "unitPrice": "14.30"}
+  ]
+}

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Independent deterministic procurement REST compatibility simulator with synthetic data.">
+  <meta name="theme-color" content="#173f3a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'; worker-src 'none'">
+  <title>Static Procurement Cloud Lab</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to workspace</a>
+  <div class="app-shell">
+    <header class="global-header">
+      <a class="brand" href="#/overview" aria-label="Static Procurement Cloud Lab overview">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>
+          <strong>Static Procurement Cloud Lab</strong>
+          <small>Procurement Operations Workbench</small>
+        </span>
+      </a>
+      <div class="tenant-identity">
+        <span class="tenant-name">Meridian Grove Manufacturing</span>
+        <span class="environment-chip">Synthetic tenant · UTC</span>
+      </div>
+      <button class="icon-button mobile-nav-button" id="mobile-nav-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">☰</button>
+    </header>
+
+    <aside class="side-rail" id="primary-nav" aria-label="Primary navigation">
+      <nav>
+        <p class="nav-label">Procurement</p>
+        <a href="#/overview" data-view="overview"><span aria-hidden="true">◫</span>Overview</a>
+        <a href="#/suppliers" data-view="suppliers"><span aria-hidden="true">◇</span>Suppliers</a>
+        <a href="#/requisitions" data-view="requisitions"><span aria-hidden="true">≡</span>Requisitions</a>
+        <a href="#/purchase-orders" data-view="purchase-orders"><span aria-hidden="true">▤</span>Purchase Orders</a>
+        <a href="#/receiving" data-view="receiving"><span aria-hidden="true">⇩</span>Receiving</a>
+        <a href="#/invoices" data-view="invoices"><span aria-hidden="true">▧</span>Invoices</a>
+        <a href="#/approvals" data-view="approvals"><span aria-hidden="true">✓</span>Approvals</a>
+        <p class="nav-label">Lab</p>
+        <a href="#/simulation" data-view="simulation"><span aria-hidden="true">⌘</span>Simulation / API</a>
+      </nav>
+      <div class="rail-disclosure">
+        <strong>Independent simulator</strong>
+        <span>Unaffiliated, synthetic, and static by default. Runtime writes stay in this tab.</span>
+      </div>
+    </aside>
+
+    <main id="workspace" class="workspace" tabindex="-1">
+      <div class="workbench-bar">
+        <div>
+          <p class="eyebrow" id="breadcrumb">Procurement / Overview</p>
+          <h1 id="view-title">Overview</h1>
+        </div>
+        <label class="persona-control">
+          <span>Simulation persona <small>(not authorization)</small></span>
+          <select id="persona-select" aria-label="Simulation approval persona"></select>
+        </label>
+      </div>
+
+      <aside class="compatibility-notice" aria-label="Compatibility disclosure">
+        <strong>Compatibility lab:</strong>
+        <span>Independently authored subset targeting Oracle Fusion Cloud Procurement REST APIs. Synthetic data; no Oracle service or affiliation. Committed JSON is read-only; injected runtime behavior is in-memory.</span>
+      </aside>
+
+      <section id="overview-view" class="view-panel" aria-labelledby="view-title">
+        <div class="metric-grid" id="metric-grid"></div>
+        <div class="overview-grid">
+          <article class="panel">
+            <div class="panel-heading"><div><p class="eyebrow">Work queue</p><h2>Pending approvals</h2></div><button type="button" class="text-button" data-go="approvals">Open queue</button></div>
+            <div id="approval-queue" class="queue-list"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-heading"><div><p class="eyebrow">Supply flow</p><h2>Receipts due</h2></div><button type="button" class="text-button" data-go="receiving">Open receiving</button></div>
+            <div id="receipt-queue" class="queue-list"></div>
+          </article>
+          <article class="panel span-two">
+            <div class="panel-heading"><div><p class="eyebrow">Deterministic status</p><h2>Procure-to-receive flow</h2></div><span id="virtual-clock" class="clock-chip"></span></div>
+            <div id="flow-summary" class="flow-summary"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="records-view" class="view-panel" hidden aria-labelledby="view-title">
+        <div class="record-toolbar">
+          <label class="search-field"><span class="sr-only">Search current view</span><input id="record-search" type="search" placeholder="Search this view" autocomplete="off"></label>
+          <label><span class="sr-only">Sort records</span><select id="record-sort" aria-label="Sort records"></select></label>
+          <label id="subview-control" hidden><span class="sr-only">Receiving subview</span><select id="subview-select" aria-label="Receiving subview"><option value="requests">Receipt requests</option><option value="receipts">Receipts</option></select></label>
+          <button id="new-record-button" class="primary-button" type="button" hidden>New requisition</button>
+          <button id="export-csv-button" class="secondary-button" type="button">Export view</button>
+        </div>
+        <div class="table-shell" tabindex="0" aria-label="Records grid">
+          <table>
+            <thead id="record-head"></thead>
+            <tbody id="record-body"></tbody>
+          </table>
+        </div>
+        <div class="paging-bar">
+          <span id="paging-summary">0 records</span>
+          <div><button id="previous-page" type="button" class="secondary-button">Previous</button><span id="page-number">Page 1 of 1</span><button id="next-page" type="button" class="secondary-button">Next</button></div>
+        </div>
+      </section>
+
+      <section id="simulation-view" class="view-panel" hidden aria-labelledby="view-title">
+        <div class="simulation-grid">
+          <article class="panel">
+            <div class="panel-heading"><div><p class="eyebrow">Injected runtime</p><h2>API request composer</h2></div><span class="runtime-badge">Memory only</span></div>
+            <form id="api-form" class="stack-form">
+              <div class="method-path"><label>Method<select id="api-method"><option>GET</option><option>POST</option><option>PATCH</option><option>DELETE</option></select></label><label>Extensionless path<input id="api-path" value="/fscmRestApi/resources/11.13.18.05/requisitions?limit=3" spellcheck="false"></label></div>
+              <label>JSON body<textarea id="api-body" rows="7" spellcheck="false" placeholder='{"Description":"..."}'></textarea></label>
+              <label>If-Match (writes to existing records/actions)<input id="api-etag" spellcheck="false" placeholder='W/"g0-r1-..."'></label>
+              <div class="button-row"><button class="primary-button" type="submit">Send request</button><button class="secondary-button" id="copy-output-button" type="button">Copy output</button></div>
+            </form>
+            <pre id="api-output" class="api-output" tabindex="0" aria-live="polite">Ready.</pre>
+          </article>
+          <div class="simulation-side">
+            <article class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">Fault injection</p><h2>Attempt plan</h2></div></div>
+              <form id="fault-form" class="stack-form compact">
+                <label>Fault<select id="fault-type"><option value="503">503 Service Unavailable</option><option value="429">429 Too Many Requests</option><option value="network">Network failure</option><option value="timeout">Timeout</option><option value="malformed">Malformed JSON</option><option value="delay">Virtual delay</option><option value="post-commit-loss">Post-commit response loss</option></select></label>
+                <label>Attempts<input id="fault-times" type="number" min="1" max="20" value="1"></label>
+                <label>Delay (ms)<input id="fault-delay" type="number" min="0" value="1000"></label>
+                <div class="button-row"><button class="secondary-button" type="submit">Apply plan</button><button id="clear-faults-button" class="text-button" type="button">Clear</button></div>
+              </form>
+            </article>
+            <article class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">Virtual tenant</p><h2>Run controls</h2></div></div>
+              <div class="stack-form compact">
+                <label>Advance minutes<input id="advance-minutes" type="number" min="0" value="60"></label>
+                <div class="button-row"><button id="advance-time-button" class="secondary-button" type="button">Advance</button><button id="reset-button" class="danger-button" type="button">Reset runtime</button></div>
+                <div class="button-row"><button id="export-run-button" class="secondary-button" type="button">Export run</button><label class="file-button">Replay run<input id="replay-run-input" type="file" accept="application/json"></label></div>
+              </div>
+            </article>
+            <article class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">Inspection</p><h2>Canonical digests</h2></div></div>
+              <dl id="digest-list" class="digest-list"></dl>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside id="record-detail" class="detail-pane" hidden aria-label="Selected record">
+      <div class="detail-header">
+        <div><p class="eyebrow" id="detail-kind">Record</p><h2 id="detail-title">Details</h2><span id="detail-status"></span></div>
+        <button id="close-detail" class="icon-button" type="button" aria-label="Close details">×</button>
+      </div>
+      <div id="stale-banner" class="stale-banner" hidden><span>This record changed. Refresh before retrying.</span><button id="refresh-record" class="text-button" type="button">Refresh</button></div>
+      <div id="action-bar" class="action-bar"></div>
+      <div class="detail-tabs" role="tablist" aria-label="Record detail sections">
+        <button type="button" role="tab" data-tab="header" aria-selected="true">Header</button>
+        <button type="button" role="tab" data-tab="lines" aria-selected="false">Lines</button>
+        <button type="button" role="tab" data-tab="history" aria-selected="false">History</button>
+        <button type="button" role="tab" data-tab="related" aria-selected="false">Related</button>
+      </div>
+      <div id="detail-content" class="detail-content"></div>
+      <div id="edit-footer" class="edit-footer" hidden><span>Unsaved changes</span><div><button id="cancel-edit" class="secondary-button" type="button">Cancel</button><button id="save-edit" class="primary-button" type="button">Save</button></div></div>
+    </aside>
+  </div>
+
+  <dialog id="command-dialog" aria-labelledby="command-dialog-title">
+    <form id="command-form" method="dialog">
+      <div class="dialog-heading"><div><p class="eyebrow">Lifecycle command</p><h2 id="command-dialog-title">Command</h2></div><button class="icon-button" value="cancel" aria-label="Close dialog">×</button></div>
+      <div id="command-fields" class="stack-form"></div>
+      <p id="command-help" class="field-help"></p>
+      <div class="dialog-actions"><button class="secondary-button" value="cancel">Cancel</button><button id="command-submit" class="primary-button" value="default">Continue</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="new-requisition-dialog" aria-labelledby="new-requisition-title">
+    <form id="new-requisition-form">
+      <div class="dialog-heading"><div><p class="eyebrow">Compound transaction</p><h2 id="new-requisition-title">New requisition</h2></div><button id="close-new-requisition" class="icon-button" type="button" aria-label="Close dialog">×</button></div>
+      <div class="two-column-form">
+        <label>Description<input name="Description" required maxlength="240"></label>
+        <label>Business unit<select name="BusinessUnitId" required></select></label>
+        <label>Requester<select name="RequesterId" required></select></label>
+        <label>Justification<input name="Justification" maxlength="500"></label>
+      </div>
+      <fieldset><legend>Line 1</legend><div class="two-column-form">
+        <label>Item<select name="ItemTemplate" required></select></label>
+        <label>Quantity<input name="Quantity" required value="1.000" pattern="(?:0|[1-9]\d*)\.\d{3}"></label>
+        <label>Supplier<select name="SupplierId" required></select></label>
+        <label>Supplier site<select name="SupplierSiteId" required></select></label>
+        <label>Deliver-to location<select name="DeliverToLocationId" required></select></label>
+        <label>Need-by UTC<input name="NeedByDate" required value="2026-05-01T09:00:00.000Z"></label>
+      </div></fieldset>
+      <p class="field-help">This lab creates one validated line in a single atomic transaction. Add further lines from the saved Draft requisition.</p>
+      <div class="dialog-actions"><button id="cancel-new-requisition" class="secondary-button" type="button">Cancel</button><button class="primary-button" type="submit">Create draft</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <form method="dialog">
+      <h2 id="confirm-title">Discard unsaved changes?</h2>
+      <p id="confirm-message">Your changes will be lost.</p>
+      <div class="dialog-actions"><button value="cancel" class="secondary-button">Keep editing</button><button value="confirm" class="danger-button">Discard</button></div>
+    </form>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "InvoiceId": "795e4a54-1c50-5ff7-b23b-3cd533ef29f8",
+      "InvoiceLineId": "0d07e0f5-82a1-5f82-af11-3453297b29b7",
+      "ItemNumber": "BLT-A42",
+      "LineAmount": "67.40",
+      "LineAmountMinor": 6740,
+      "LineNumber": 2,
+      "MatchStatus": "Matched",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "575a32cb-0cfc-547c-9253-8f4017fb6b22",
+      "Quantity": "4.000",
+      "ReceiptLineId": "74fa193e-f84a-516c-ad8a-faae66f12956",
+      "UOMCode": "EA",
+      "UnitPrice": "16.85",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/795e4a54-1c50-5ff7-b23b-3cd533ef29f8/child/lines/0d07e0f5-82a1-5f82-af11-3453297b29b7",
+          "kind": "item",
+          "name": "supplierInvoiceLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "InvoiceId": "795e4a54-1c50-5ff7-b23b-3cd533ef29f8",
+      "InvoiceLineId": "4dfb3941-6df2-5bd3-a0b3-60d70d4f45cf",
+      "ItemNumber": "RLY-SAFE-2",
+      "LineAmount": "1920.60",
+      "LineAmountMinor": 192060,
+      "LineNumber": 1,
+      "MatchStatus": "Matched",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "840d8516-e913-5040-ba05-bb78a368065e",
+      "Quantity": "11.000",
+      "ReceiptLineId": "ee053e4b-2ba9-5cc8-8043-ea11078e0d13",
+      "UOMCode": "EA",
+      "UnitPrice": "174.60",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/795e4a54-1c50-5ff7-b23b-3cd533ef29f8/child/lines/4dfb3941-6df2-5bd3-a0b3-60d70d4f45cf",
+          "kind": "item",
+          "name": "supplierInvoiceLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/795e4a54-1c50-5ff7-b23b-3cd533ef29f8/child/lines",
+      "kind": "collection",
+      "name": "supplierInvoiceLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

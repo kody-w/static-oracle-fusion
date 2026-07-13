@@ -1,0 +1,256 @@
+{
+  "count": 10,
+  "hasMore": false,
+  "items": [
+    {
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "CreationDate": "2026-04-02T11:00:00.000Z",
+      "InventoryOrganizationId": "eda60a66-8e8b-5fd7-ae5a-7672b61f5709",
+      "LastUpdateDate": "2026-04-02T11:00:00.000Z",
+      "LineCount": 2,
+      "OrderNumber": "PO-MG-2026-0011",
+      "POHeaderId": "ceca2783-7770-5f5d-993d-207638ae0e3a",
+      "PackingSlip": "PS-00009",
+      "ReceiptDate": "2026-04-02T11:00:00.000Z",
+      "ReceiptHeaderId": "1994d147-6e6d-5020-ae6a-68b13b68a5c5",
+      "ReceiptNumber": "RCV-MG-2026-0009",
+      "Status": "Received",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/1994d147-6e6d-5020-ae6a-68b13b68a5c5",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-04-03T11:00:00.000Z",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "LastUpdateDate": "2026-04-03T11:00:00.000Z",
+      "LineCount": 3,
+      "OrderNumber": "PO-MG-2026-0012",
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "PackingSlip": "PS-00010",
+      "ReceiptDate": "2026-04-03T11:00:00.000Z",
+      "ReceiptHeaderId": "3c385dae-2189-575c-9afa-fe4bd2681de4",
+      "ReceiptNumber": "RCV-MG-2026-0010",
+      "Status": "Received",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/3c385dae-2189-575c-9afa-fe4bd2681de4",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "CreationDate": "2026-03-25T11:00:00.000Z",
+      "InventoryOrganizationId": "eda60a66-8e8b-5fd7-ae5a-7672b61f5709",
+      "LastUpdateDate": "2026-03-25T11:00:00.000Z",
+      "LineCount": 2,
+      "OrderNumber": "PO-MG-2026-0003",
+      "POHeaderId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "PackingSlip": "PS-00001",
+      "ReceiptDate": "2026-03-25T11:00:00.000Z",
+      "ReceiptHeaderId": "43840f1d-f2cf-59f4-83a0-96e14fd8e4b7",
+      "ReceiptNumber": "RCV-MG-2026-0001",
+      "Status": "Received",
+      "SupplierId": "bd69a398-ca62-5c29-8cd4-4fe94160c59f",
+      "SupplierName": "Prairie Circuit Cooperative",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/43840f1d-f2cf-59f4-83a0-96e14fd8e4b7",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-03-30T11:00:00.000Z",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "LastUpdateDate": "2026-03-30T17:00:00.000Z",
+      "LineCount": 3,
+      "OrderNumber": "PO-MG-2026-0008",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "PackingSlip": "PS-00006",
+      "ReceiptDate": "2026-03-30T11:00:00.000Z",
+      "ReceiptHeaderId": "43ea402a-a8a4-5dac-a385-c760eaaf6a29",
+      "ReceiptNumber": "RCV-MG-2026-0006",
+      "Status": "Partially Returned",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/43ea402a-a8a4-5dac-a385-c760eaaf6a29",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "CreationDate": "2026-03-26T11:00:00.000Z",
+      "InventoryOrganizationId": "37937676-478f-5134-b39a-82d817ac5488",
+      "LastUpdateDate": "2026-03-26T11:00:00.000Z",
+      "LineCount": 3,
+      "OrderNumber": "PO-MG-2026-0004",
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "PackingSlip": "PS-00002",
+      "ReceiptDate": "2026-03-26T11:00:00.000Z",
+      "ReceiptHeaderId": "85b1262f-52f8-556b-bb1b-f017047129ec",
+      "ReceiptNumber": "RCV-MG-2026-0002",
+      "Status": "Received",
+      "SupplierId": "cfc0894f-3e56-519e-a9a4-378df8d6e617",
+      "SupplierName": "Alpine Pallet Studio",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/85b1262f-52f8-556b-bb1b-f017047129ec",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-03-31T11:00:00.000Z",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "LastUpdateDate": "2026-03-31T11:00:00.000Z",
+      "LineCount": 3,
+      "OrderNumber": "PO-MG-2026-0009",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "PackingSlip": "PS-00007",
+      "ReceiptDate": "2026-03-31T11:00:00.000Z",
+      "ReceiptHeaderId": "8fd490e4-0204-54af-819b-290580476922",
+      "ReceiptNumber": "RCV-MG-2026-0007",
+      "Status": "Received",
+      "SupplierId": "bb50cf34-21d9-51a4-9ac0-82f26c4928a3",
+      "SupplierName": "Redwood Process Controls",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/8fd490e4-0204-54af-819b-290580476922",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "CreationDate": "2026-03-29T11:00:00.000Z",
+      "InventoryOrganizationId": "9bc0a4ff-e240-563a-9ba6-7dda18cef9a0",
+      "LastUpdateDate": "2026-03-29T11:00:00.000Z",
+      "LineCount": 2,
+      "OrderNumber": "PO-MG-2026-0007",
+      "POHeaderId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "PackingSlip": "PS-00005",
+      "ReceiptDate": "2026-03-29T11:00:00.000Z",
+      "ReceiptHeaderId": "b1dd594b-6cc1-5f55-88f2-13fb50597fa6",
+      "ReceiptNumber": "RCV-MG-2026-0005",
+      "Status": "Received",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/b1dd594b-6cc1-5f55-88f2-13fb50597fa6",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-04-01T11:00:00.000Z",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "LastUpdateDate": "2026-04-01T11:00:00.000Z",
+      "LineCount": 3,
+      "OrderNumber": "PO-MG-2026-0009",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "PackingSlip": "PS-00008",
+      "ReceiptDate": "2026-04-01T11:00:00.000Z",
+      "ReceiptHeaderId": "c2b53ed1-3853-5456-b6f8-27463249afee",
+      "ReceiptNumber": "RCV-MG-2026-0008",
+      "Status": "Received",
+      "SupplierId": "bb50cf34-21d9-51a4-9ac0-82f26c4928a3",
+      "SupplierName": "Redwood Process Controls",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/c2b53ed1-3853-5456-b6f8-27463249afee",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "CreationDate": "2026-03-28T11:00:00.000Z",
+      "InventoryOrganizationId": "eda60a66-8e8b-5fd7-ae5a-7672b61f5709",
+      "LastUpdateDate": "2026-03-28T11:00:00.000Z",
+      "LineCount": 2,
+      "OrderNumber": "PO-MG-2026-0006",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "PackingSlip": "PS-00004",
+      "ReceiptDate": "2026-03-28T11:00:00.000Z",
+      "ReceiptHeaderId": "da163642-e5fb-5a22-b163-dc1360a15d7e",
+      "ReceiptNumber": "RCV-MG-2026-0004",
+      "Status": "Received",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/da163642-e5fb-5a22-b163-dc1360a15d7e",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-03-27T11:00:00.000Z",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "LastUpdateDate": "2026-03-27T11:00:00.000Z",
+      "LineCount": 2,
+      "OrderNumber": "PO-MG-2026-0005",
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "PackingSlip": "PS-00003",
+      "ReceiptDate": "2026-03-27T11:00:00.000Z",
+      "ReceiptHeaderId": "edd784b6-da3f-583d-86fd-093bf041ac5e",
+      "ReceiptNumber": "RCV-MG-2026-0003",
+      "Status": "Received",
+      "SupplierId": "033a41a1-a9bf-5c7d-8723-1c06577a529a",
+      "SupplierName": "Copper Glade MRO",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/edd784b6-da3f-583d-86fd-093bf041ac5e",
+          "kind": "item",
+          "name": "receipts",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 10,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts",
+      "kind": "collection",
+      "name": "receipts",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

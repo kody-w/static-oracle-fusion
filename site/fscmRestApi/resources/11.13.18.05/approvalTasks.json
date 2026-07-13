@@ -1,0 +1,583 @@
+{
+  "count": 27,
+  "hasMore": false,
+  "items": [
+    {
+      "ApprovalTaskId": "06e39a46-ef2c-52bf-9773-adf1a2faadcb",
+      "AssignedDate": "2026-03-22T09:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-22T09:00:00.000Z",
+      "DocumentId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "DocumentNumber": "PO-MG-2026-0010",
+      "DocumentType": "Purchase Order",
+      "Status": "Canceled",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/06e39a46-ef2c-52bf-9773-adf1a2faadcb",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "1942d940-2f8a-57ca-bef4-afbb9ae7d35b",
+      "AssignedDate": "2026-03-20T10:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-21T10:00:00.000Z",
+      "DocumentId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "DocumentNumber": "PO-MG-2026-0008",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/1942d940-2f8a-57ca-bef4-afbb9ae7d35b",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "25e18115-c460-5950-ae85-9e2dc77b993e",
+      "AssignedDate": "2026-03-04T11:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic high-value manager approval.",
+      "CompletedDate": "2026-03-04T11:00:00.000Z",
+      "DocumentId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "DocumentNumber": "REQ-MG-2026-0011",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 2,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/25e18115-c460-5950-ae85-9e2dc77b993e",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "279caa2c-2a42-53e5-84f0-8b1d45441c0d",
+      "AssignedDate": "2026-03-15T11:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-16T11:00:00.000Z",
+      "DocumentId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "DocumentNumber": "PO-MG-2026-0003",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/279caa2c-2a42-53e5-84f0-8b1d45441c0d",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "2a9d16ee-fb82-5986-a5ca-7a5a74d81a93",
+      "AssignedDate": "2026-03-21T11:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-22T11:00:00.000Z",
+      "DocumentId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "DocumentNumber": "PO-MG-2026-0009",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/2a9d16ee-fb82-5986-a5ca-7a5a74d81a93",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "33684ab1-8c38-5c9d-9d13-50a4ec03e7e7",
+      "AssignedDate": "2026-03-10T10:00:00.000Z",
+      "Assignee": "Jules Harbor",
+      "AssigneeId": "d3e1e0f8-dfce-51cd-805a-94d6b19aef8b",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-11T09:00:00.000Z",
+      "DocumentId": "950f519b-8847-5eec-9c82-49d2d59514c0",
+      "DocumentNumber": "REQ-MG-2026-0018",
+      "DocumentType": "Requisition",
+      "Status": "Canceled",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/33684ab1-8c38-5c9d-9d13-50a4ec03e7e7",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "5b4245ce-8f11-58ec-9a5a-ff40df297900",
+      "AssignedDate": "2026-03-17T10:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-18T10:00:00.000Z",
+      "DocumentId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "DocumentNumber": "PO-MG-2026-0005",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/5b4245ce-8f11-58ec-9a5a-ff40df297900",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "6556331c-7d90-5b31-8497-494553338986",
+      "AssignedDate": "2026-03-19T09:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-20T09:00:00.000Z",
+      "DocumentId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "DocumentNumber": "PO-MG-2026-0007",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/6556331c-7d90-5b31-8497-494553338986",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "71dc5205-f589-5347-98b1-f64b7660b876",
+      "AssignedDate": "2026-03-18T11:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-19T11:00:00.000Z",
+      "DocumentId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "DocumentNumber": "PO-MG-2026-0006",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/71dc5205-f589-5347-98b1-f64b7660b876",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "72f6c2a7-edc1-5b81-bfc1-a1e90dbcaf2f",
+      "AssignedDate": "2026-02-24T12:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": null,
+      "CompletedDate": null,
+      "DocumentId": "5b611d1e-1e99-5ae9-a6c4-d5119b912923",
+      "DocumentNumber": "REQ-MG-2026-0004",
+      "DocumentType": "Requisition",
+      "Status": "Assigned",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/72f6c2a7-edc1-5b81-bfc1-a1e90dbcaf2f",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "7726b578-0dbf-5e58-822b-ebe222ab7468",
+      "AssignedDate": "2026-03-06T10:00:00.000Z",
+      "Assignee": "Morgan Vale",
+      "AssigneeId": "74e3fb1c-1803-53b3-a02f-08d7ecb2a9d0",
+      "Comment": "Synthetic fixture approval.",
+      "CompletedDate": "2026-03-07T10:00:00.000Z",
+      "DocumentId": "4697d813-1f72-5bef-b71c-53bcbc80df8e",
+      "DocumentNumber": "REQ-MG-2026-0014",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/7726b578-0dbf-5e58-822b-ebe222ab7468",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "7bfbbbd9-61ee-5880-b416-f3e79f65e975",
+      "AssignedDate": "2026-03-23T10:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-24T10:00:00.000Z",
+      "DocumentId": "ceca2783-7770-5f5d-993d-207638ae0e3a",
+      "DocumentNumber": "PO-MG-2026-0011",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/7bfbbbd9-61ee-5880-b416-f3e79f65e975",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "831b5d2c-0b23-5387-9d05-f804d6a9d5fb",
+      "AssignedDate": "2026-03-24T11:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-25T11:00:00.000Z",
+      "DocumentId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "DocumentNumber": "PO-MG-2026-0012",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/831b5d2c-0b23-5387-9d05-f804d6a9d5fb",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "ae2fa83c-559b-5aac-89f4-89b8f6fa5c0c",
+      "AssignedDate": "2026-03-08T12:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-09T09:00:00.000Z",
+      "DocumentId": "6ea63146-00ac-5a96-bc7c-041e30c01c20",
+      "DocumentNumber": "REQ-MG-2026-0016",
+      "DocumentType": "Requisition",
+      "Status": "Rejected",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/ae2fa83c-559b-5aac-89f4-89b8f6fa5c0c",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "b6e73a11-ff28-5252-b41d-9847eac983cc",
+      "AssignedDate": "2026-02-28T12:00:00.000Z",
+      "Assignee": "Morgan Vale",
+      "AssigneeId": "74e3fb1c-1803-53b3-a02f-08d7ecb2a9d0",
+      "Comment": "Synthetic fixture approval.",
+      "CompletedDate": "2026-03-01T12:00:00.000Z",
+      "DocumentId": "c6b82920-77f8-5b44-a1f6-05fc22021a15",
+      "DocumentNumber": "REQ-MG-2026-0008",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/b6e73a11-ff28-5252-b41d-9847eac983cc",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "c0484302-944d-5599-8634-a3a41760ea0f",
+      "AssignedDate": "2026-03-14T10:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": null,
+      "CompletedDate": null,
+      "DocumentId": "0c1af675-da0c-5fdc-bf39-b64bd68a466e",
+      "DocumentNumber": "PO-MG-2026-0002",
+      "DocumentType": "Purchase Order",
+      "Status": "Assigned",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/c0484302-944d-5599-8634-a3a41760ea0f",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "c3dec3c8-7883-57bf-893d-1551ce4490db",
+      "AssignedDate": "2026-03-09T09:00:00.000Z",
+      "Assignee": "Sage Copper",
+      "AssigneeId": "46931878-687d-51c2-b907-360ea4d5d7a0",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-10T09:00:00.000Z",
+      "DocumentId": "edcfb703-9d5d-5112-9e55-26ccf59477ab",
+      "DocumentNumber": "REQ-MG-2026-0017",
+      "DocumentType": "Requisition",
+      "Status": "Rejected",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/c3dec3c8-7883-57bf-893d-1551ce4490db",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "cbd20b4e-1a95-5278-93a5-0ed21838c414",
+      "AssignedDate": "2026-02-25T09:00:00.000Z",
+      "Assignee": "Sage Copper",
+      "AssigneeId": "46931878-687d-51c2-b907-360ea4d5d7a0",
+      "Comment": null,
+      "CompletedDate": null,
+      "DocumentId": "df5ce008-e633-5530-b2d6-43d65d19bf56",
+      "DocumentNumber": "REQ-MG-2026-0005",
+      "DocumentType": "Requisition",
+      "Status": "Assigned",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/cbd20b4e-1a95-5278-93a5-0ed21838c414",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "cd035241-a51d-5bc0-8876-2fa0c2727a54",
+      "AssignedDate": "2026-03-03T11:00:00.000Z",
+      "Assignee": "Sage Copper",
+      "AssigneeId": "46931878-687d-51c2-b907-360ea4d5d7a0",
+      "Comment": "Synthetic fixture approval.",
+      "CompletedDate": "2026-03-04T11:00:00.000Z",
+      "DocumentId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "DocumentNumber": "REQ-MG-2026-0011",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/cd035241-a51d-5bc0-8876-2fa0c2727a54",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "cd611f41-81b9-5a15-8104-b11376c1467f",
+      "AssignedDate": "2026-03-02T10:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture approval.",
+      "CompletedDate": "2026-03-03T10:00:00.000Z",
+      "DocumentId": "105989f4-46c0-5862-bff5-5e59d9e3eb44",
+      "DocumentNumber": "REQ-MG-2026-0010",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/cd611f41-81b9-5a15-8104-b11376c1467f",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "d2c385ec-980f-5cb1-b84d-cd5737297265",
+      "AssignedDate": "2026-02-26T10:00:00.000Z",
+      "Assignee": "Jules Harbor",
+      "AssigneeId": "d3e1e0f8-dfce-51cd-805a-94d6b19aef8b",
+      "Comment": null,
+      "CompletedDate": null,
+      "DocumentId": "dd721578-b199-5034-9756-9880c4238e8a",
+      "DocumentNumber": "REQ-MG-2026-0006",
+      "DocumentType": "Requisition",
+      "Status": "Assigned",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/d2c385ec-980f-5cb1-b84d-cd5737297265",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "da8e8843-6e92-5070-8e2d-69283a14cb7c",
+      "AssignedDate": "2026-03-01T09:00:00.000Z",
+      "Assignee": "Jules Harbor",
+      "AssigneeId": "d3e1e0f8-dfce-51cd-805a-94d6b19aef8b",
+      "Comment": "Synthetic fixture approval.",
+      "CompletedDate": "2026-03-02T09:00:00.000Z",
+      "DocumentId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "DocumentNumber": "REQ-MG-2026-0009",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/da8e8843-6e92-5070-8e2d-69283a14cb7c",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "dd4e392d-16fe-5668-8c33-ba1146981f1d",
+      "AssignedDate": "2026-03-04T12:00:00.000Z",
+      "Assignee": "Jules Harbor",
+      "AssigneeId": "d3e1e0f8-dfce-51cd-805a-94d6b19aef8b",
+      "Comment": "Synthetic fixture approval.",
+      "CompletedDate": "2026-03-05T12:00:00.000Z",
+      "DocumentId": "bd6eb961-d944-5828-a580-21f8174e4a86",
+      "DocumentNumber": "REQ-MG-2026-0012",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/dd4e392d-16fe-5668-8c33-ba1146981f1d",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "df437c0d-162f-5eed-a074-e2e04114827a",
+      "AssignedDate": "2026-03-05T09:00:00.000Z",
+      "Assignee": "Remy Field",
+      "AssigneeId": "f6401f50-9fe4-5d20-b61a-06d2313160a8",
+      "Comment": "Synthetic fixture approval.",
+      "CompletedDate": "2026-03-06T09:00:00.000Z",
+      "DocumentId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "DocumentNumber": "REQ-MG-2026-0013",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/df437c0d-162f-5eed-a074-e2e04114827a",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "e32c25da-8545-512f-9c6c-d6da6c18216b",
+      "AssignedDate": "2026-02-27T11:00:00.000Z",
+      "Assignee": "Remy Field",
+      "AssigneeId": "f6401f50-9fe4-5d20-b61a-06d2313160a8",
+      "Comment": null,
+      "CompletedDate": null,
+      "DocumentId": "eb8d5da1-df4e-5d8f-8e54-12ba416c378a",
+      "DocumentNumber": "REQ-MG-2026-0007",
+      "DocumentType": "Requisition",
+      "Status": "Assigned",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/e32c25da-8545-512f-9c6c-d6da6c18216b",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "e45b22f0-8fc8-58ab-ab2c-8e6494615849",
+      "AssignedDate": "2026-03-16T09:00:00.000Z",
+      "Assignee": "Avery Rowan",
+      "AssigneeId": "75095205-db81-5c77-8692-985e7bec484d",
+      "Comment": "Synthetic fixture decision.",
+      "CompletedDate": "2026-03-17T09:00:00.000Z",
+      "DocumentId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "DocumentNumber": "PO-MG-2026-0004",
+      "DocumentType": "Purchase Order",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/e45b22f0-8fc8-58ab-ab2c-8e6494615849",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ApprovalTaskId": "ec995403-85a6-5699-96b2-c0a68c4e8b6c",
+      "AssignedDate": "2026-03-07T11:00:00.000Z",
+      "Assignee": "Jules Harbor",
+      "AssigneeId": "d3e1e0f8-dfce-51cd-805a-94d6b19aef8b",
+      "Comment": "Synthetic fixture approval.",
+      "CompletedDate": "2026-03-08T11:00:00.000Z",
+      "DocumentId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "DocumentNumber": "REQ-MG-2026-0015",
+      "DocumentType": "Requisition",
+      "Status": "Approved",
+      "TaskOrder": 1,
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks/ec995403-85a6-5699-96b2-c0a68c4e8b6c",
+          "kind": "item",
+          "name": "approvalTasks",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 27,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/approvalTasks",
+      "kind": "collection",
+      "name": "approvalTasks",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

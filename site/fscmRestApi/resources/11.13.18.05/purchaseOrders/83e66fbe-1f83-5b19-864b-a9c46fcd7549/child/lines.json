@@ -1,0 +1,106 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-21T11:00:00.000Z",
+      "ItemDescription": "Double-wall shipping carton",
+      "ItemNumber": "PKG-CTN-M",
+      "LastUpdateDate": "2026-04-01T11:00:00.000Z",
+      "LineAmount": "18.80",
+      "LineAmountMinor": 1880,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "8.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "8.000",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "2ba367d1-9b64-5289-80db-8208b8b37a89",
+      "ReceivedQuantity": "8.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "a9473913-c861-5c24-9f3b-2a888f8f40f9",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "2.35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/83e66fbe-1f83-5b19-864b-a9c46fcd7549/child/lines/2ba367d1-9b64-5289-80db-8208b8b37a89",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-21T11:00:00.000Z",
+      "ItemDescription": "Industrial temperature sensor",
+      "ItemNumber": "SNS-TEMP-4",
+      "LastUpdateDate": "2026-04-01T11:00:00.000Z",
+      "LineAmount": "520.50",
+      "LineAmountMinor": 52050,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "6.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "6.000",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "3eb5509a-bcb9-5344-b038-391edbfca4ac",
+      "ReceivedQuantity": "6.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "6db15f4c-0152-5215-b79b-112318b9a6a7",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "86.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/83e66fbe-1f83-5b19-864b-a9c46fcd7549/child/lines/3eb5509a-bcb9-5344-b038-391edbfca4ac",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "FASTENERS",
+      "CreationDate": "2026-03-21T11:00:00.000Z",
+      "ItemDescription": "M8 stainless hex bolt, 30 mm",
+      "ItemNumber": "FST-M8-30",
+      "LastUpdateDate": "2026-04-01T11:00:00.000Z",
+      "LineAmount": "6.72",
+      "LineAmountMinor": 672,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "16.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "16.000",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "c7ab4ecc-ea94-545d-bf42-62aab50c561b",
+      "ReceivedQuantity": "16.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "0f4f166f-0e26-5a6e-837b-fd6e00324596",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "0.42",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/83e66fbe-1f83-5b19-864b-a9c46fcd7549/child/lines/c7ab4ecc-ea94-545d-bf42-62aab50c561b",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/83e66fbe-1f83-5b19-864b-a9c46fcd7549/child/lines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

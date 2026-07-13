@@ -1,0 +1,85 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "InvoiceId": "85326178-f154-589f-a748-b0eb9f7818a6",
+      "InvoiceLineId": "10446dc2-23f4-5f7a-99df-47d80a99a116",
+      "ItemNumber": "FLT-AIR-18",
+      "LineAmount": "274.50",
+      "LineAmountMinor": 27450,
+      "LineNumber": 1,
+      "MatchStatus": "Matched",
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "ef894b2b-f227-593e-8bf5-20b8bfc85e26",
+      "Quantity": "10.000",
+      "ReceiptLineId": "1795149b-dd2b-5c29-8045-d58ca555c3ed",
+      "UOMCode": "EA",
+      "UnitPrice": "27.45",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/85326178-f154-589f-a748-b0eb9f7818a6/child/lines/10446dc2-23f4-5f7a-99df-47d80a99a116",
+          "kind": "item",
+          "name": "supplierInvoiceLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "InvoiceId": "85326178-f154-589f-a748-b0eb9f7818a6",
+      "InvoiceLineId": "464aee37-194b-5d40-b3af-aa44f1736070",
+      "ItemNumber": "BRG-6205",
+      "LineAmount": "259.00",
+      "LineAmountMinor": 25900,
+      "LineNumber": 3,
+      "MatchStatus": "Matched",
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "b309884d-7bd4-5914-b898-6c67928f04b3",
+      "Quantity": "14.000",
+      "ReceiptLineId": "b45d4529-40b4-50c8-af7d-38abd6ee3114",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/85326178-f154-589f-a748-b0eb9f7818a6/child/lines/464aee37-194b-5d40-b3af-aa44f1736070",
+          "kind": "item",
+          "name": "supplierInvoiceLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "InvoiceId": "85326178-f154-589f-a748-b0eb9f7818a6",
+      "InvoiceLineId": "d81a175f-0cc3-5009-b54d-3c2c19f9b6b0",
+      "ItemNumber": "PPE-VEST-HV",
+      "LineAmount": "171.60",
+      "LineAmountMinor": 17160,
+      "LineNumber": 2,
+      "MatchStatus": "Matched",
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "482d6e1c-a40e-54ed-9f71-4180ea3f0595",
+      "Quantity": "12.000",
+      "ReceiptLineId": "33de3b7a-b8bd-5467-a48b-b1e16a3f89b9",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/85326178-f154-589f-a748-b0eb9f7818a6/child/lines/d81a175f-0cc3-5009-b54d-3c2c19f9b6b0",
+          "kind": "item",
+          "name": "supplierInvoiceLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/85326178-f154-589f-a748-b0eb9f7818a6/child/lines",
+      "kind": "collection",
+      "name": "supplierInvoiceLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

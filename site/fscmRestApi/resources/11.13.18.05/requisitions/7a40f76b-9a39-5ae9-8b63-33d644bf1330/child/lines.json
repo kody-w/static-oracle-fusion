@@ -1,0 +1,109 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-06T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "ItemDescription": "High-visibility safety vest",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-03-24T11:00:00.000Z",
+      "LineAmount": "400.40",
+      "LineAmountMinor": 40040,
+      "LineNumber": 2,
+      "NeedByDate": "2026-05-01T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "28.000",
+      "Quantity": "28.000",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "2e6e1929-228f-557b-8dd4-deb4f78c8795",
+      "Status": "Ordered",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/7a40f76b-9a39-5ae9-8b63-33d644bf1330/child/lines/2e6e1929-228f-557b-8dd4-deb4f78c8795",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-06T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "ItemDescription": "Pleated intake air filter",
+      "ItemNumber": "FLT-AIR-18",
+      "LastUpdateDate": "2026-03-24T11:00:00.000Z",
+      "LineAmount": "631.35",
+      "LineAmountMinor": 63135,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-30T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "23.000",
+      "Quantity": "23.000",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "5d9c6da5-4b48-50e1-ada6-5f97e7d75d3f",
+      "Status": "Ordered",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "UOMCode": "EA",
+      "UnitPrice": "27.45",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/7a40f76b-9a39-5ae9-8b63-33d644bf1330/child/lines/5d9c6da5-4b48-50e1-ada6-5f97e7d75d3f",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-03-06T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-03-24T11:00:00.000Z",
+      "LineAmount": "610.50",
+      "LineAmountMinor": 61050,
+      "LineNumber": 3,
+      "NeedByDate": "2026-05-02T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "33.000",
+      "Quantity": "33.000",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "ffe833de-287f-5834-9207-2fb8db949750",
+      "Status": "Ordered",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/7a40f76b-9a39-5ae9-8b63-33d644bf1330/child/lines/ffe833de-287f-5834-9207-2fb8db949750",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/7a40f76b-9a39-5ae9-8b63-33d644bf1330/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

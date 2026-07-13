@@ -1,0 +1,109 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-02-22T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "ItemDescription": "Sixteen-channel I/O controller",
+      "ItemNumber": "CTL-IO-16",
+      "LastUpdateDate": "2026-02-22T11:00:00.000Z",
+      "LineAmount": "7688.00",
+      "LineAmountMinor": 768800,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-19T09:00:00.000Z",
+      "OpenQuantity": "31.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "31.000",
+      "RequisitionHeaderId": "f9a7c634-351c-5657-aef8-407d46990509",
+      "RequisitionLineId": "73000d54-4321-5d7d-80f0-c7bec6e0063c",
+      "Status": "Draft",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "UOMCode": "EA",
+      "UnitPrice": "248.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/f9a7c634-351c-5657-aef8-407d46990509/child/lines/73000d54-4321-5d7d-80f0-c7bec6e0063c",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-02-22T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "ItemDescription": "Cut-resistant work gloves",
+      "ItemNumber": "PPE-GLV-C5",
+      "LastUpdateDate": "2026-02-22T11:00:00.000Z",
+      "LineAmount": "291.20",
+      "LineAmountMinor": 29120,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-18T09:00:00.000Z",
+      "OpenQuantity": "26.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "26.000",
+      "RequisitionHeaderId": "f9a7c634-351c-5657-aef8-407d46990509",
+      "RequisitionLineId": "7c8beddb-643d-58ee-b68f-9b32163daf06",
+      "Status": "Draft",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "UOMCode": "PR",
+      "UnitPrice": "11.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/f9a7c634-351c-5657-aef8-407d46990509/child/lines/7c8beddb-643d-58ee-b68f-9b32163daf06",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "INSTRUMENTS",
+      "CreationDate": "2026-02-22T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "ItemDescription": "Pressure gauge, 0-100 PSI",
+      "ItemNumber": "GAU-P100",
+      "LastUpdateDate": "2026-02-22T11:00:00.000Z",
+      "LineAmount": "2336.40",
+      "LineAmountMinor": 233640,
+      "LineNumber": 3,
+      "NeedByDate": "2026-04-20T09:00:00.000Z",
+      "OpenQuantity": "36.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "36.000",
+      "RequisitionHeaderId": "f9a7c634-351c-5657-aef8-407d46990509",
+      "RequisitionLineId": "dc91f8d7-d1a3-5292-8e74-848a602d772c",
+      "Status": "Draft",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "UOMCode": "EA",
+      "UnitPrice": "64.90",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/f9a7c634-351c-5657-aef8-407d46990509/child/lines/dc91f8d7-d1a3-5292-8e74-848a602d772c",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/f9a7c634-351c-5657-aef8-407d46990509/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

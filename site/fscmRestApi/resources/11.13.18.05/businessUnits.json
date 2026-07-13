@@ -1,0 +1,58 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "ActiveFlag": true,
+      "BusinessUnitCode": "MGM_CORP",
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "BusinessUnitName": "Meridian Grove Corporate",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/businessUnits/7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+          "kind": "item",
+          "name": "businessUnits",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "BusinessUnitCode": "MGM_IND",
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "BusinessUnitName": "Industrial Systems",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/businessUnits/8fcdd88f-079b-59f2-a311-4b44ed044f13",
+          "kind": "item",
+          "name": "businessUnits",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "BusinessUnitCode": "MGM_CON",
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "BusinessUnitName": "Consumer Products",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/businessUnits/e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+          "kind": "item",
+          "name": "businessUnits",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/businessUnits",
+      "kind": "collection",
+      "name": "businessUnits",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

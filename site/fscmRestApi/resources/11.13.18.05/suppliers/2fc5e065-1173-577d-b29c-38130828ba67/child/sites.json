@@ -1,0 +1,64 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "610 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-11T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-11T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10005-WEST",
+      "Status": "Active",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierNumber": "SUP-10005",
+      "SupplierSiteId": "d0150128-061b-5084-93dc-91b18eab58b7",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/2fc5e065-1173-577d-b29c-38130828ba67/child/sites/d0150128-061b-5084-93dc-91b18eab58b7",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "609 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-11T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-11T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10005-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierName": "Ember Ridge Safety",
+      "SupplierNumber": "SUP-10005",
+      "SupplierSiteId": "e0af3ea7-8969-553b-910e-88c47ff4a045",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/2fc5e065-1173-577d-b29c-38130828ba67/child/sites/e0af3ea7-8969-553b-910e-88c47ff4a045",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/2fc5e065-1173-577d-b29c-38130828ba67/child/sites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

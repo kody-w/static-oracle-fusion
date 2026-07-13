@@ -1,0 +1,36 @@
+{
+  "count": 1,
+  "hasMore": false,
+  "items": [
+    {
+      "Amount": "4104.40",
+      "AmountMinor": 410440,
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "ChargeAccount": "01-4111-100-000",
+      "DistributionId": "ee5d9a31-fbac-5428-9818-3113e293677d",
+      "DistributionNumber": 1,
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "0cfa90d5-a959-502f-8028-1ac093a3d5ad",
+      "Quantity": "31.000",
+      "ScheduleId": "2b7fd9fe-9b5f-5db7-b0d3-83a1e1dfcf29",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/9b024b38-cced-5e00-a8ca-aacda1c1b424/child/lines/0cfa90d5-a959-502f-8028-1ac093a3d5ad/child/schedules/2b7fd9fe-9b5f-5db7-b0d3-83a1e1dfcf29/child/distributions/ee5d9a31-fbac-5428-9818-3113e293677d",
+          "kind": "item",
+          "name": "purchaseOrderDistributions",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 1,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/9b024b38-cced-5e00-a8ca-aacda1c1b424/child/lines/0cfa90d5-a959-502f-8028-1ac093a3d5ad/child/schedules/2b7fd9fe-9b5f-5db7-b0d3-83a1e1dfcf29/child/distributions",
+      "kind": "collection",
+      "name": "purchaseOrderDistributions",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

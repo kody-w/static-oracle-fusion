@@ -1,0 +1,78 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-09T10:00:00.000Z",
+      "DeliverToLocationId": "97aae5d4-dbb9-50d0-9594-252d7a498dd1",
+      "ItemDescription": "Sixteen-channel I/O controller",
+      "ItemNumber": "CTL-IO-16",
+      "LastUpdateDate": "2026-03-11T09:00:00.000Z",
+      "LineAmount": "4960.00",
+      "LineAmountMinor": 496000,
+      "LineNumber": 2,
+      "NeedByDate": "2026-05-04T09:00:00.000Z",
+      "OpenQuantity": "20.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "20.000",
+      "RequisitionHeaderId": "950f519b-8847-5eec-9c82-49d2d59514c0",
+      "RequisitionLineId": "6f786608-c461-54a1-b5c9-555cba5f2a6e",
+      "Status": "Withdrawn",
+      "SupplierId": "80fe6063-bf7a-52bc-b679-1f0adaea46ee",
+      "SupplierName": "Harbor Lattice Electronics",
+      "SupplierSiteId": "94c144a7-ff05-58c0-88fd-17a07249189b",
+      "UOMCode": "EA",
+      "UnitPrice": "248.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/950f519b-8847-5eec-9c82-49d2d59514c0/child/lines/6f786608-c461-54a1-b5c9-555cba5f2a6e",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-09T10:00:00.000Z",
+      "DeliverToLocationId": "97aae5d4-dbb9-50d0-9594-252d7a498dd1",
+      "ItemDescription": "Cut-resistant work gloves",
+      "ItemNumber": "PPE-GLV-C5",
+      "LastUpdateDate": "2026-03-11T09:00:00.000Z",
+      "LineAmount": "168.00",
+      "LineAmountMinor": 16800,
+      "LineNumber": 1,
+      "NeedByDate": "2026-05-03T09:00:00.000Z",
+      "OpenQuantity": "15.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "15.000",
+      "RequisitionHeaderId": "950f519b-8847-5eec-9c82-49d2d59514c0",
+      "RequisitionLineId": "b1235015-f37b-5581-9c47-669510abdaf8",
+      "Status": "Withdrawn",
+      "SupplierId": "80fe6063-bf7a-52bc-b679-1f0adaea46ee",
+      "SupplierName": "Harbor Lattice Electronics",
+      "SupplierSiteId": "94c144a7-ff05-58c0-88fd-17a07249189b",
+      "UOMCode": "PR",
+      "UnitPrice": "11.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/950f519b-8847-5eec-9c82-49d2d59514c0/child/lines/b1235015-f37b-5581-9c47-669510abdaf8",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/950f519b-8847-5eec-9c82-49d2d59514c0/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

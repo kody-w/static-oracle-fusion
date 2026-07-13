@@ -1,0 +1,80 @@
+{
+  "count": 4,
+  "hasMore": false,
+  "items": [
+    {
+      "ActiveFlag": true,
+      "BusinessUnit": "Consumer Products",
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "OrganizationCode": "MGM-TX1",
+      "OrganizationName": "Texas Consumer Inventory",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/inventoryOrganizations/189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+          "kind": "item",
+          "name": "inventoryOrganizations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "BusinessUnit": "Industrial Systems",
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "InventoryOrganizationId": "37937676-478f-5134-b39a-82d817ac5488",
+      "OrganizationCode": "MGM-OH1",
+      "OrganizationName": "Ohio Assembly Inventory",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/inventoryOrganizations/37937676-478f-5134-b39a-82d817ac5488",
+          "kind": "item",
+          "name": "inventoryOrganizations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "BusinessUnit": "Industrial Systems",
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "InventoryOrganizationId": "9bc0a4ff-e240-563a-9ba6-7dda18cef9a0",
+      "OrganizationCode": "MGM-OR1",
+      "OrganizationName": "Oregon Components Inventory",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/inventoryOrganizations/9bc0a4ff-e240-563a-9ba6-7dda18cef9a0",
+          "kind": "item",
+          "name": "inventoryOrganizations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "BusinessUnit": "Meridian Grove Corporate",
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "InventoryOrganizationId": "eda60a66-8e8b-5fd7-ae5a-7672b61f5709",
+      "OrganizationCode": "MGM-NV1",
+      "OrganizationName": "Nevada Distribution Inventory",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/inventoryOrganizations/eda60a66-8e8b-5fd7-ae5a-7672b61f5709",
+          "kind": "item",
+          "name": "inventoryOrganizations",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 4,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/inventoryOrganizations",
+      "kind": "collection",
+      "name": "inventoryOrganizations",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

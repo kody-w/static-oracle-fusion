@@ -1,0 +1,94 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CreationDate": "2026-03-30T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-03-30T11:00:00.000Z",
+      "LineNumber": 3,
+      "NetQuantity": "9.500",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "1197c51d-e64b-52af-a9a4-896b69020da7",
+      "ReceiptHeaderId": "43ea402a-a8a4-5dac-a385-c760eaaf6a29",
+      "ReceiptLineId": "7fe53ee6-eaee-5fe5-a3de-d12a74c7158e",
+      "ReceivedQuantity": "9.500",
+      "ReturnedQuantity": "0.000",
+      "ScheduleId": "08fadab5-9663-56b6-8b64-1bc788305d76",
+      "Status": "Received",
+      "UOMCode": "EA",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/43ea402a-a8a4-5dac-a385-c760eaaf6a29/child/lines/7fe53ee6-eaee-5fe5-a3de-d12a74c7158e",
+          "kind": "item",
+          "name": "receiptLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CreationDate": "2026-03-30T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-03-30T11:00:00.000Z",
+      "LineNumber": 2,
+      "NetQuantity": "8.000",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "ff4a04b4-88e3-572c-999c-2d4210bf3dca",
+      "ReceiptHeaderId": "43ea402a-a8a4-5dac-a385-c760eaaf6a29",
+      "ReceiptLineId": "92066143-26fb-5576-b027-583487b8a099",
+      "ReceivedQuantity": "8.000",
+      "ReturnedQuantity": "0.000",
+      "ScheduleId": "1b69a633-23d8-5ffd-85ff-e867a5fc3494",
+      "Status": "Received",
+      "UOMCode": "EA",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/43ea402a-a8a4-5dac-a385-c760eaaf6a29/child/lines/92066143-26fb-5576-b027-583487b8a099",
+          "kind": "item",
+          "name": "receiptLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CreationDate": "2026-03-30T11:00:00.000Z",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "ItemNumber": "FLT-AIR-18",
+      "LastUpdateDate": "2026-03-30T17:00:00.000Z",
+      "LineNumber": 1,
+      "NetQuantity": "4.875",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "b117c998-f080-5e0a-ba4b-045cdda6d51d",
+      "ReceiptHeaderId": "43ea402a-a8a4-5dac-a385-c760eaaf6a29",
+      "ReceiptLineId": "d93b053c-3308-5a23-b541-9fcbf275a9f1",
+      "ReceivedQuantity": "6.500",
+      "ReturnedQuantity": "1.625",
+      "ScheduleId": "531d0a81-0d49-51cb-a9f2-ac739bdc473c",
+      "Status": "Partially Returned",
+      "UOMCode": "EA",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/43ea402a-a8a4-5dac-a385-c760eaaf6a29/child/lines/d93b053c-3308-5a23-b541-9fcbf275a9f1",
+          "kind": "item",
+          "name": "receiptLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/43ea402a-a8a4-5dac-a385-c760eaaf6a29/child/lines",
+      "kind": "collection",
+      "name": "receiptLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

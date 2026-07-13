@@ -1,0 +1,248 @@
+{
+  "count": 8,
+  "hasMore": false,
+  "items": [
+    {
+      "AccountingDate": "2026-03-31T09:00:00.000Z",
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-03-31T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "InvoiceAmount": "2497.70",
+      "InvoiceAmountMinor": 249770,
+      "InvoiceDate": "2026-03-31T09:00:00.000Z",
+      "InvoiceId": "0de65143-8038-5e27-ac3f-7322f7fe75f3",
+      "InvoiceNumber": "INV-10005-0002",
+      "LastUpdateDate": "2026-03-31T09:00:00.000Z",
+      "OrderNumber": "PO-MG-2026-0005",
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "PaidAmount": "0.00",
+      "PaidAmountMinor": 0,
+      "PaymentDate": null,
+      "Status": "Validated",
+      "SupplierId": "033a41a1-a9bf-5c7d-8723-1c06577a529a",
+      "SupplierName": "Copper Glade MRO",
+      "SupplierSiteId": "63e515a9-fcbb-5067-a9b0-4933eb0cc534",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/0de65143-8038-5e27-ac3f-7322f7fe75f3",
+          "kind": "item",
+          "name": "supplierInvoices",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "AccountingDate": "2026-03-30T09:00:00.000Z",
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "CreationDate": "2026-03-30T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "InvoiceAmount": "143.18",
+      "InvoiceAmountMinor": 14318,
+      "InvoiceDate": "2026-03-30T09:00:00.000Z",
+      "InvoiceId": "31e8e783-8fa6-510b-a03a-02a30560f429",
+      "InvoiceNumber": "INV-10003-0001",
+      "LastUpdateDate": "2026-03-30T09:00:00.000Z",
+      "OrderNumber": "PO-MG-2026-0003",
+      "POHeaderId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "PaidAmount": "0.00",
+      "PaidAmountMinor": 0,
+      "PaymentDate": null,
+      "Status": "Unvalidated",
+      "SupplierId": "bd69a398-ca62-5c29-8cd4-4fe94160c59f",
+      "SupplierName": "Prairie Circuit Cooperative",
+      "SupplierSiteId": "9a540abe-7485-5ad8-820a-b80f69d41f35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/31e8e783-8fa6-510b-a03a-02a30560f429",
+          "kind": "item",
+          "name": "supplierInvoices",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "AccountingDate": "2026-04-05T09:00:00.000Z",
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-04-05T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "InvoiceAmount": "546.02",
+      "InvoiceAmountMinor": 54602,
+      "InvoiceDate": "2026-04-05T09:00:00.000Z",
+      "InvoiceId": "5bb11b2c-05ce-557c-b731-8ee64d606264",
+      "InvoiceNumber": "INV-10009-0007",
+      "LastUpdateDate": "2026-04-06T09:00:00.000Z",
+      "OrderNumber": "PO-MG-2026-0009",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "PaidAmount": "546.02",
+      "PaidAmountMinor": 54602,
+      "PaymentDate": "2026-04-06T09:00:00.000Z",
+      "Status": "Paid",
+      "SupplierId": "bb50cf34-21d9-51a4-9ac0-82f26c4928a3",
+      "SupplierName": "Redwood Process Controls",
+      "SupplierSiteId": "a6d3df0a-e873-57b6-99da-21e32d3f2cb8",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/5bb11b2c-05ce-557c-b731-8ee64d606264",
+          "kind": "item",
+          "name": "supplierInvoices",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "AccountingDate": "2026-04-01T09:00:00.000Z",
+      "BusinessUnitId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "CreationDate": "2026-04-01T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "InvoiceAmount": "1988.00",
+      "InvoiceAmountMinor": 198800,
+      "InvoiceDate": "2026-04-01T09:00:00.000Z",
+      "InvoiceId": "795e4a54-1c50-5ff7-b23b-3cd533ef29f8",
+      "InvoiceNumber": "INV-10006-0003",
+      "LastUpdateDate": "2026-04-01T09:00:00.000Z",
+      "OrderNumber": "PO-MG-2026-0006",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "PaidAmount": "0.00",
+      "PaidAmountMinor": 0,
+      "PaymentDate": null,
+      "Status": "Validated",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierSiteId": "3ba9d540-0266-5090-8117-9941d158eb5f",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/795e4a54-1c50-5ff7-b23b-3cd533ef29f8",
+          "kind": "item",
+          "name": "supplierInvoices",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "AccountingDate": "2026-04-04T09:00:00.000Z",
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-04-04T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "InvoiceAmount": "423.97",
+      "InvoiceAmountMinor": 42397,
+      "InvoiceDate": "2026-04-04T09:00:00.000Z",
+      "InvoiceId": "83232e10-f34f-5b79-acdc-c9723e25e21f",
+      "InvoiceNumber": "INV-10008-0006",
+      "LastUpdateDate": "2026-04-05T09:00:00.000Z",
+      "OrderNumber": "PO-MG-2026-0008",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "PaidAmount": "423.97",
+      "PaidAmountMinor": 42397,
+      "PaymentDate": "2026-04-05T09:00:00.000Z",
+      "Status": "Paid",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/83232e10-f34f-5b79-acdc-c9723e25e21f",
+          "kind": "item",
+          "name": "supplierInvoices",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "AccountingDate": "2026-04-06T09:00:00.000Z",
+      "BusinessUnitId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "CreationDate": "2026-04-06T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "InvoiceAmount": "705.10",
+      "InvoiceAmountMinor": 70510,
+      "InvoiceDate": "2026-04-06T09:00:00.000Z",
+      "InvoiceId": "85326178-f154-589f-a748-b0eb9f7818a6",
+      "InvoiceNumber": "INV-10012-0008",
+      "LastUpdateDate": "2026-04-06T09:00:00.000Z",
+      "OrderNumber": "PO-MG-2026-0012",
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "PaidAmount": "0.00",
+      "PaidAmountMinor": 0,
+      "PaymentDate": null,
+      "Status": "Validated",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierName": "Northstar Fastener Works",
+      "SupplierSiteId": "92dfb334-3d8b-5315-90aa-eb96fd3a3ef5",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/85326178-f154-589f-a748-b0eb9f7818a6",
+          "kind": "item",
+          "name": "supplierInvoices",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "AccountingDate": "2026-04-02T09:00:00.000Z",
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "CreationDate": "2026-04-02T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "InvoiceAmount": "1555.10",
+      "InvoiceAmountMinor": 155510,
+      "InvoiceDate": "2026-04-02T09:00:00.000Z",
+      "InvoiceId": "8edd1c3f-a909-5929-b7e9-85682bf6494e",
+      "InvoiceNumber": "INV-10007-0004",
+      "LastUpdateDate": "2026-04-02T09:00:00.000Z",
+      "OrderNumber": "PO-MG-2026-0007",
+      "POHeaderId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "PaidAmount": "0.00",
+      "PaidAmountMinor": 0,
+      "PaymentDate": null,
+      "Status": "On Hold",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierSiteId": "46f6c6e7-6e38-555d-90f5-2db639edd937",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/8edd1c3f-a909-5929-b7e9-85682bf6494e",
+          "kind": "item",
+          "name": "supplierInvoices",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "AccountingDate": "2026-04-03T09:00:00.000Z",
+      "BusinessUnitId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "CreationDate": "2026-04-03T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "InvoiceAmount": "3611.65",
+      "InvoiceAmountMinor": 361165,
+      "InvoiceDate": "2026-04-03T09:00:00.000Z",
+      "InvoiceId": "cfdd53ce-1b09-53b7-9ea9-1f72697aa739",
+      "InvoiceNumber": "INV-10004-0005",
+      "LastUpdateDate": "2026-04-04T09:00:00.000Z",
+      "OrderNumber": "PO-MG-2026-0004",
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "PaidAmount": "3611.65",
+      "PaidAmountMinor": 361165,
+      "PaymentDate": "2026-04-04T09:00:00.000Z",
+      "Status": "Paid",
+      "SupplierId": "cfc0894f-3e56-519e-a9a4-378df8d6e617",
+      "SupplierName": "Alpine Pallet Studio",
+      "SupplierSiteId": "cb0a0aba-c6a7-5ced-ad50-4a799394225a",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices/cfdd53ce-1b09-53b7-9ea9-1f72697aa739",
+          "kind": "item",
+          "name": "supplierInvoices",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 8,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/supplierInvoices",
+      "kind": "collection",
+      "name": "supplierInvoices",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

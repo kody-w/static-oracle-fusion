@@ -1,0 +1,78 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-02-21T10:00:00.000Z",
+      "DeliverToLocationId": "032a7ee5-41b7-58ed-945c-8abdc039b4eb",
+      "ItemDescription": "Industrial temperature sensor",
+      "ItemNumber": "SNS-TEMP-4",
+      "LastUpdateDate": "2026-02-21T10:00:00.000Z",
+      "LineAmount": "1648.25",
+      "LineAmountMinor": 164825,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-17T09:00:00.000Z",
+      "OpenQuantity": "19.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "19.000",
+      "RequisitionHeaderId": "4b303212-c368-5088-b1b4-489d0f019645",
+      "RequisitionLineId": "2d96465f-dc6b-5853-a8e2-ae4032c823e0",
+      "Status": "Draft",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierSiteId": "46f6c6e7-6e38-555d-90f5-2db639edd937",
+      "UOMCode": "EA",
+      "UnitPrice": "86.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4b303212-c368-5088-b1b4-489d0f019645/child/lines/2d96465f-dc6b-5853-a8e2-ae4032c823e0",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-02-21T10:00:00.000Z",
+      "DeliverToLocationId": "032a7ee5-41b7-58ed-945c-8abdc039b4eb",
+      "ItemDescription": "Double-wall shipping carton",
+      "ItemNumber": "PKG-CTN-M",
+      "LastUpdateDate": "2026-02-21T10:00:00.000Z",
+      "LineAmount": "56.40",
+      "LineAmountMinor": 5640,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-18T09:00:00.000Z",
+      "OpenQuantity": "24.000",
+      "OrderedQuantity": "0.000",
+      "Quantity": "24.000",
+      "RequisitionHeaderId": "4b303212-c368-5088-b1b4-489d0f019645",
+      "RequisitionLineId": "bb247ff0-8c2b-597d-a7d8-1dddf1bbc1df",
+      "Status": "Draft",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierName": "Cedar Arc Components",
+      "SupplierSiteId": "46f6c6e7-6e38-555d-90f5-2db639edd937",
+      "UOMCode": "EA",
+      "UnitPrice": "2.35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4b303212-c368-5088-b1b4-489d0f019645/child/lines/bb247ff0-8c2b-597d-a7d8-1dddf1bbc1df",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/4b303212-c368-5088-b1b4-489d0f019645/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

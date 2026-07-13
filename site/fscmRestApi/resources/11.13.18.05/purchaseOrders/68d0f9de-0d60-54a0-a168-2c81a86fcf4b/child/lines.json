@@ -1,0 +1,76 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-15T11:00:00.000Z",
+      "ItemDescription": "Double-wall shipping carton",
+      "ItemNumber": "PKG-CTN-M",
+      "LastUpdateDate": "2026-03-25T11:00:00.000Z",
+      "LineAmount": "39.95",
+      "LineAmountMinor": 3995,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "8.500",
+      "OpenQuantity": "8.500",
+      "OrderedQuantity": "17.000",
+      "POHeaderId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "POLineId": "16998cb5-f720-57fe-83ab-b0559c05301f",
+      "ReceivedQuantity": "8.500",
+      "RequisitionHeaderId": "105989f4-46c0-5862-bff5-5e59d9e3eb44",
+      "RequisitionLineId": "5e0ba20c-4df7-5723-83dd-82eaaf32723d",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "2.35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/68d0f9de-0d60-54a0-a168-2c81a86fcf4b/child/lines/16998cb5-f720-57fe-83ab-b0559c05301f",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-15T11:00:00.000Z",
+      "ItemDescription": "Cut-resistant work gloves",
+      "ItemNumber": "PPE-GLV-C5",
+      "LastUpdateDate": "2026-03-25T11:00:00.000Z",
+      "LineAmount": "246.40",
+      "LineAmountMinor": 24640,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "11.000",
+      "OpenQuantity": "11.000",
+      "OrderedQuantity": "22.000",
+      "POHeaderId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "POLineId": "60916202-04f7-5fb3-96e7-8538adf3ae07",
+      "ReceivedQuantity": "11.000",
+      "RequisitionHeaderId": "105989f4-46c0-5862-bff5-5e59d9e3eb44",
+      "RequisitionLineId": "81b8ad08-459e-547d-b024-7319aad08cde",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "PR",
+      "UnitPrice": "11.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/68d0f9de-0d60-54a0-a168-2c81a86fcf4b/child/lines/60916202-04f7-5fb3-96e7-8538adf3ae07",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/68d0f9de-0d60-54a0-a168-2c81a86fcf4b/child/lines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

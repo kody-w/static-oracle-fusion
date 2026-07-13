@@ -1,0 +1,109 @@
+{
+  "count": 3,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-04T09:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "A-section industrial drive belt",
+      "ItemNumber": "BLT-A42",
+      "LastUpdateDate": "2026-03-23T10:00:00.000Z",
+      "LineAmount": "235.90",
+      "LineAmountMinor": 23590,
+      "LineNumber": 2,
+      "NeedByDate": "2026-04-29T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "14.000",
+      "Quantity": "14.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "82e8abe6-d1cc-5fd1-b9ca-e12645b3f1a7",
+      "Status": "Ordered",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierSiteId": "3ba9d540-0266-5090-8117-9941d158eb5f",
+      "UOMCode": "EA",
+      "UnitPrice": "16.85",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/37eb56f6-1b6c-5529-9eda-bd92c87da9ad/child/lines/82e8abe6-d1cc-5fd1-b9ca-e12645b3f1a7",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-04T09:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Thermal transfer labels, 4 inch",
+      "ItemNumber": "LBL-THM-4",
+      "LastUpdateDate": "2026-03-23T10:00:00.000Z",
+      "LineAmount": "725.80",
+      "LineAmountMinor": 72580,
+      "LineNumber": 3,
+      "NeedByDate": "2026-04-30T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "19.000",
+      "Quantity": "19.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "9e170b66-2460-5cf5-b3ed-c35949fd6822",
+      "Status": "Ordered",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierSiteId": "3ba9d540-0266-5090-8117-9941d158eb5f",
+      "UOMCode": "RL",
+      "UnitPrice": "38.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/37eb56f6-1b6c-5529-9eda-bd92c87da9ad/child/lines/9e170b66-2460-5cf5-b3ed-c35949fd6822",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-04T09:00:00.000Z",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "ItemDescription": "Dual-channel safety relay",
+      "ItemNumber": "RLY-SAFE-2",
+      "LastUpdateDate": "2026-03-23T10:00:00.000Z",
+      "LineAmount": "6634.80",
+      "LineAmountMinor": 663480,
+      "LineNumber": 1,
+      "NeedByDate": "2026-04-28T09:00:00.000Z",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "38.000",
+      "Quantity": "38.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "a0753dc0-b7ba-5070-836d-aab09ac6be1b",
+      "Status": "Ordered",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierName": "Blue Cairn Industrial Supply",
+      "SupplierSiteId": "3ba9d540-0266-5090-8117-9941d158eb5f",
+      "UOMCode": "EA",
+      "UnitPrice": "174.60",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/37eb56f6-1b6c-5529-9eda-bd92c87da9ad/child/lines/a0753dc0-b7ba-5070-836d-aab09ac6be1b",
+          "kind": "item",
+          "name": "requisitionLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 3,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/requisitions/37eb56f6-1b6c-5529-9eda-bd92c87da9ad/child/lines",
+      "kind": "collection",
+      "name": "requisitionLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

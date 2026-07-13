@@ -1,0 +1,976 @@
+{
+  "count": 32,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-17T10:00:00.000Z",
+      "ItemDescription": "Food-grade equipment lubricant",
+      "ItemNumber": "LUB-FG-4",
+      "LastUpdateDate": "2026-03-27T11:00:00.000Z",
+      "LineAmount": "4104.40",
+      "LineAmountMinor": 410440,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "15.500",
+      "OpenQuantity": "15.500",
+      "OrderedQuantity": "31.000",
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "0cfa90d5-a959-502f-8028-1ac093a3d5ad",
+      "ReceivedQuantity": "15.500",
+      "RequisitionHeaderId": "bd6eb961-d944-5828-a580-21f8174e4a86",
+      "RequisitionLineId": "f97c1bb4-f979-5726-bfcf-2389b1fce0ed",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "CA",
+      "UnitPrice": "132.40",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/0cfa90d5-a959-502f-8028-1ac093a3d5ad",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-03-20T10:00:00.000Z",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-04-04T09:00:00.000Z",
+      "LineAmount": "351.50",
+      "LineAmountMinor": 35150,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "9.500",
+      "OpenQuantity": "9.500",
+      "OrderedQuantity": "19.000",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "1197c51d-e64b-52af-a9a4-896b69020da7",
+      "ReceivedQuantity": "9.500",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "ffe833de-287f-5834-9207-2fb8db949750",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed for Receiving",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/1197c51d-e64b-52af-a9a4-896b69020da7",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-19T09:00:00.000Z",
+      "ItemDescription": "Shielded control cable, 100 ft",
+      "ItemNumber": "CBL-SH-100",
+      "LastUpdateDate": "2026-03-29T11:00:00.000Z",
+      "LineAmount": "2499.00",
+      "LineAmountMinor": 249900,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "10.500",
+      "OpenQuantity": "10.500",
+      "OrderedQuantity": "21.000",
+      "POHeaderId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "POLineId": "12231d54-a54d-5279-83d7-a890eb520986",
+      "ReceivedQuantity": "10.500",
+      "RequisitionHeaderId": "4697d813-1f72-5bef-b71c-53bcbc80df8e",
+      "RequisitionLineId": "129925fd-8271-576f-9a2b-e0652ef0bd43",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "RL",
+      "UnitPrice": "119.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/12231d54-a54d-5279-83d7-a890eb520986",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-15T11:00:00.000Z",
+      "ItemDescription": "Double-wall shipping carton",
+      "ItemNumber": "PKG-CTN-M",
+      "LastUpdateDate": "2026-03-25T11:00:00.000Z",
+      "LineAmount": "39.95",
+      "LineAmountMinor": 3995,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "8.500",
+      "OpenQuantity": "8.500",
+      "OrderedQuantity": "17.000",
+      "POHeaderId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "POLineId": "16998cb5-f720-57fe-83ab-b0559c05301f",
+      "ReceivedQuantity": "8.500",
+      "RequisitionHeaderId": "105989f4-46c0-5862-bff5-5e59d9e3eb44",
+      "RequisitionLineId": "5e0ba20c-4df7-5723-83dd-82eaaf32723d",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "2.35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/16998cb5-f720-57fe-83ab-b0559c05301f",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-21T11:00:00.000Z",
+      "ItemDescription": "Double-wall shipping carton",
+      "ItemNumber": "PKG-CTN-M",
+      "LastUpdateDate": "2026-04-01T11:00:00.000Z",
+      "LineAmount": "18.80",
+      "LineAmountMinor": 1880,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "8.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "8.000",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "2ba367d1-9b64-5289-80db-8208b8b37a89",
+      "ReceivedQuantity": "8.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "a9473913-c861-5c24-9f3b-2a888f8f40f9",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "2.35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/2ba367d1-9b64-5289-80db-8208b8b37a89",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-14T10:00:00.000Z",
+      "ItemDescription": "Double-wall shipping carton",
+      "ItemNumber": "PKG-CTN-M",
+      "LastUpdateDate": "2026-03-14T10:00:00.000Z",
+      "LineAmount": "28.20",
+      "LineAmountMinor": 2820,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "12.000",
+      "OrderedQuantity": "12.000",
+      "POHeaderId": "0c1af675-da0c-5fdc-bf39-b64bd68a466e",
+      "POLineId": "3b18cef9-f4b6-53ca-972e-00c28e2aef8e",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "a9473913-c861-5c24-9f3b-2a888f8f40f9",
+      "ReturnedQuantity": "0.000",
+      "Status": "Pending Approval",
+      "UOMCode": "EA",
+      "UnitPrice": "2.35",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/3b18cef9-f4b6-53ca-972e-00c28e2aef8e",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-21T11:00:00.000Z",
+      "ItemDescription": "Industrial temperature sensor",
+      "ItemNumber": "SNS-TEMP-4",
+      "LastUpdateDate": "2026-04-01T11:00:00.000Z",
+      "LineAmount": "520.50",
+      "LineAmountMinor": 52050,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "6.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "6.000",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "3eb5509a-bcb9-5344-b038-391edbfca4ac",
+      "ReceivedQuantity": "6.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "6db15f4c-0152-5215-b79b-112318b9a6a7",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "86.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/3eb5509a-bcb9-5344-b038-391edbfca4ac",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-23T10:00:00.000Z",
+      "ItemDescription": "Thermal transfer labels, 4 inch",
+      "ItemNumber": "LBL-THM-4",
+      "LastUpdateDate": "2026-03-24T10:00:00.000Z",
+      "LineAmount": "305.60",
+      "LineAmountMinor": 30560,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "8.000",
+      "OrderedQuantity": "8.000",
+      "POHeaderId": "ceca2783-7770-5f5d-993d-207638ae0e3a",
+      "POLineId": "41b6557f-d650-5cd8-bb9a-bb9d1f357467",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "9e170b66-2460-5cf5-b3ed-c35949fd6822",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "RL",
+      "UnitPrice": "38.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/41b6557f-d650-5cd8-bb9a-bb9d1f357467",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-24T11:00:00.000Z",
+      "ItemDescription": "High-visibility safety vest",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-04-03T11:00:00.000Z",
+      "LineAmount": "171.60",
+      "LineAmountMinor": 17160,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "12.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "12.000",
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "482d6e1c-a40e-54ed-9f71-4180ea3f0595",
+      "ReceivedQuantity": "12.000",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "2e6e1929-228f-557b-8dd4-deb4f78c8795",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/482d6e1c-a40e-54ed-9f71-4180ea3f0595",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-14T10:00:00.000Z",
+      "ItemDescription": "Industrial temperature sensor",
+      "ItemNumber": "SNS-TEMP-4",
+      "LastUpdateDate": "2026-03-14T10:00:00.000Z",
+      "LineAmount": "780.75",
+      "LineAmountMinor": 78075,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "9.000",
+      "OrderedQuantity": "9.000",
+      "POHeaderId": "0c1af675-da0c-5fdc-bf39-b64bd68a466e",
+      "POLineId": "4f3228cd-9b3e-54dc-8608-a0109ae55e82",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "6db15f4c-0152-5215-b79b-112318b9a6a7",
+      "ReturnedQuantity": "0.000",
+      "Status": "Pending Approval",
+      "UOMCode": "EA",
+      "UnitPrice": "86.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/4f3228cd-9b3e-54dc-8608-a0109ae55e82",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-18T11:00:00.000Z",
+      "ItemDescription": "A-section industrial drive belt",
+      "ItemNumber": "BLT-A42",
+      "LastUpdateDate": "2026-03-28T11:00:00.000Z",
+      "LineAmount": "134.80",
+      "LineAmountMinor": 13480,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "4.000",
+      "OpenQuantity": "4.000",
+      "OrderedQuantity": "8.000",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "575a32cb-0cfc-547c-9253-8f4017fb6b22",
+      "ReceivedQuantity": "4.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "82e8abe6-d1cc-5fd1-b9ca-e12645b3f1a7",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "16.85",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/575a32cb-0cfc-547c-9253-8f4017fb6b22",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-13T09:00:00.000Z",
+      "ItemDescription": "High-visibility safety vest",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-03-13T09:00:00.000Z",
+      "LineAmount": "457.60",
+      "LineAmountMinor": 45760,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "32.000",
+      "OrderedQuantity": "32.000",
+      "POHeaderId": "46786848-04a5-5d26-9b28-c4d2aec42508",
+      "POLineId": "58b7dbe4-9b37-59e4-bd7b-3e99f764c9ab",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "c6b82920-77f8-5b44-a1f6-05fc22021a15",
+      "RequisitionLineId": "3cd35aed-a150-584e-a53b-557a981372d0",
+      "ReturnedQuantity": "0.000",
+      "Status": "Draft",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/58b7dbe4-9b37-59e4-bd7b-3e99f764c9ab",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-22T09:00:00.000Z",
+      "ItemDescription": "Food-grade equipment lubricant",
+      "ItemNumber": "LUB-FG-4",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "1853.60",
+      "LineAmountMinor": 185360,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "14.000",
+      "OrderedQuantity": "14.000",
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "5c83b373-778c-5393-86a3-55506797c825",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "1a27edf0-6984-5676-b1f4-22520cca464f",
+      "ReturnedQuantity": "0.000",
+      "Status": "Canceled",
+      "UOMCode": "CA",
+      "UnitPrice": "132.40",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/5c83b373-778c-5393-86a3-55506797c825",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-15T11:00:00.000Z",
+      "ItemDescription": "Cut-resistant work gloves",
+      "ItemNumber": "PPE-GLV-C5",
+      "LastUpdateDate": "2026-03-25T11:00:00.000Z",
+      "LineAmount": "246.40",
+      "LineAmountMinor": 24640,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "11.000",
+      "OpenQuantity": "11.000",
+      "OrderedQuantity": "22.000",
+      "POHeaderId": "68d0f9de-0d60-54a0-a168-2c81a86fcf4b",
+      "POLineId": "60916202-04f7-5fb3-96e7-8538adf3ae07",
+      "ReceivedQuantity": "11.000",
+      "RequisitionHeaderId": "105989f4-46c0-5862-bff5-5e59d9e3eb44",
+      "RequisitionLineId": "81b8ad08-459e-547d-b024-7319aad08cde",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "PR",
+      "UnitPrice": "11.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/60916202-04f7-5fb3-96e7-8538adf3ae07",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "INSTRUMENTS",
+      "CreationDate": "2026-03-22T09:00:00.000Z",
+      "ItemDescription": "Pressure gauge, 0-100 PSI",
+      "ItemNumber": "GAU-P100",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "778.80",
+      "LineAmountMinor": 77880,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "12.000",
+      "OrderedQuantity": "12.000",
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "61bc91e8-75ab-5694-8eb5-94edd55287b8",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "34b83bad-d654-5eda-a585-fb078c171568",
+      "ReturnedQuantity": "0.000",
+      "Status": "Canceled",
+      "UOMCode": "EA",
+      "UnitPrice": "64.90",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/61bc91e8-75ab-5694-8eb5-94edd55287b8",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "INSTRUMENTS",
+      "CreationDate": "2026-03-16T09:00:00.000Z",
+      "ItemDescription": "Pressure gauge, 0-100 PSI",
+      "ItemNumber": "GAU-P100",
+      "LastUpdateDate": "2026-03-26T11:00:00.000Z",
+      "LineAmount": "1103.30",
+      "LineAmountMinor": 110330,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "8.500",
+      "OpenQuantity": "8.500",
+      "OrderedQuantity": "17.000",
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "POLineId": "62c1187d-03ab-5fff-9430-ea31d81098f1",
+      "ReceivedQuantity": "8.500",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "34b83bad-d654-5eda-a585-fb078c171568",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "64.90",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/62c1187d-03ab-5fff-9430-ea31d81098f1",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-18T11:00:00.000Z",
+      "ItemDescription": "Dual-channel safety relay",
+      "ItemNumber": "RLY-SAFE-2",
+      "LastUpdateDate": "2026-03-28T11:00:00.000Z",
+      "LineAmount": "3841.20",
+      "LineAmountMinor": 384120,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "11.000",
+      "OpenQuantity": "11.000",
+      "OrderedQuantity": "22.000",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "840d8516-e913-5040-ba05-bb78a368065e",
+      "ReceivedQuantity": "11.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "a0753dc0-b7ba-5070-836d-aab09ac6be1b",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "174.60",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/840d8516-e913-5040-ba05-bb78a368065e",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-17T10:00:00.000Z",
+      "ItemDescription": "Heat-treated standard pallet",
+      "ItemNumber": "PAL-STD-48",
+      "LastUpdateDate": "2026-03-27T11:00:00.000Z",
+      "LineAmount": "891.00",
+      "LineAmountMinor": 89100,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "18.000",
+      "OpenQuantity": "18.000",
+      "OrderedQuantity": "36.000",
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "9f6d77ba-6bcd-5b79-863e-1c3960b491f4",
+      "ReceivedQuantity": "18.000",
+      "RequisitionHeaderId": "bd6eb961-d944-5828-a580-21f8174e4a86",
+      "RequisitionLineId": "f74b160f-f2b8-50ff-9021-0464185c7fab",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "24.75",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/9f6d77ba-6bcd-5b79-863e-1c3960b491f4",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-18T11:00:00.000Z",
+      "ItemDescription": "Thermal transfer labels, 4 inch",
+      "ItemNumber": "LBL-THM-4",
+      "LastUpdateDate": "2026-03-19T11:00:00.000Z",
+      "LineAmount": "420.20",
+      "LineAmountMinor": 42020,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "11.000",
+      "OrderedQuantity": "11.000",
+      "POHeaderId": "33bf7a26-85f6-5d8d-b588-2f968e751a03",
+      "POLineId": "a1b5256c-6bc6-58f3-9256-e9c2a242f0c6",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "9e170b66-2460-5cf5-b3ed-c35949fd6822",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "RL",
+      "UnitPrice": "38.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/a1b5256c-6bc6-58f3-9256-e9c2a242f0c6",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-23T10:00:00.000Z",
+      "ItemDescription": "Dual-channel safety relay",
+      "ItemNumber": "RLY-SAFE-2",
+      "LastUpdateDate": "2026-04-02T11:00:00.000Z",
+      "LineAmount": "2793.60",
+      "LineAmountMinor": 279360,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "8.000",
+      "OpenQuantity": "8.000",
+      "OrderedQuantity": "16.000",
+      "POHeaderId": "ceca2783-7770-5f5d-993d-207638ae0e3a",
+      "POLineId": "a4337bc9-20a1-5d93-b257-283a2d5e3709",
+      "ReceivedQuantity": "8.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "a0753dc0-b7ba-5070-836d-aab09ac6be1b",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "174.60",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/a4337bc9-20a1-5d93-b257-283a2d5e3709",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "FASTENERS",
+      "CreationDate": "2026-03-14T10:00:00.000Z",
+      "ItemDescription": "M8 stainless hex bolt, 30 mm",
+      "ItemNumber": "FST-M8-30",
+      "LastUpdateDate": "2026-03-14T10:00:00.000Z",
+      "LineAmount": "9.66",
+      "LineAmountMinor": 966,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "23.000",
+      "OrderedQuantity": "23.000",
+      "POHeaderId": "0c1af675-da0c-5fdc-bf39-b64bd68a466e",
+      "POLineId": "a5009517-2d04-5848-86a6-0cc429f277a1",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "0f4f166f-0e26-5a6e-837b-fd6e00324596",
+      "ReturnedQuantity": "0.000",
+      "Status": "Pending Approval",
+      "UOMCode": "EA",
+      "UnitPrice": "0.42",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/a5009517-2d04-5848-86a6-0cc429f277a1",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-20T10:00:00.000Z",
+      "ItemDescription": "Pleated intake air filter",
+      "ItemNumber": "FLT-AIR-18",
+      "LastUpdateDate": "2026-04-04T09:00:00.000Z",
+      "LineAmount": "356.85",
+      "LineAmountMinor": 35685,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "4.875",
+      "OpenQuantity": "8.125",
+      "OrderedQuantity": "13.000",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "b117c998-f080-5e0a-ba4b-045cdda6d51d",
+      "ReceivedQuantity": "6.500",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "5d9c6da5-4b48-50e1-ada6-5f97e7d75d3f",
+      "ReturnedQuantity": "1.625",
+      "Status": "Closed for Receiving",
+      "UOMCode": "EA",
+      "UnitPrice": "27.45",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/b117c998-f080-5e0a-ba4b-045cdda6d51d",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-03-24T11:00:00.000Z",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-04-03T11:00:00.000Z",
+      "LineAmount": "259.00",
+      "LineAmountMinor": 25900,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "14.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "14.000",
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "b309884d-7bd4-5914-b898-6c67928f04b3",
+      "ReceivedQuantity": "14.000",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "ffe833de-287f-5834-9207-2fb8db949750",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/b309884d-7bd4-5914-b898-6c67928f04b3",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "FASTENERS",
+      "CreationDate": "2026-03-21T11:00:00.000Z",
+      "ItemDescription": "M8 stainless hex bolt, 30 mm",
+      "ItemNumber": "FST-M8-30",
+      "LastUpdateDate": "2026-04-01T11:00:00.000Z",
+      "LineAmount": "6.72",
+      "LineAmountMinor": 672,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "16.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "16.000",
+      "POHeaderId": "83e66fbe-1f83-5b19-864b-a9c46fcd7549",
+      "POLineId": "c7ab4ecc-ea94-545d-bf42-62aab50c561b",
+      "ReceivedQuantity": "16.000",
+      "RequisitionHeaderId": "4ed41eb1-5784-5de5-aadf-00a054d122b7",
+      "RequisitionLineId": "0f4f166f-0e26-5a6e-837b-fd6e00324596",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "0.42",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/c7ab4ecc-ea94-545d-bf42-62aab50c561b",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-19T09:00:00.000Z",
+      "ItemDescription": "Thermal transfer labels, 4 inch",
+      "ItemNumber": "LBL-THM-4",
+      "LastUpdateDate": "2026-03-29T11:00:00.000Z",
+      "LineAmount": "611.20",
+      "LineAmountMinor": 61120,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "8.000",
+      "OpenQuantity": "8.000",
+      "OrderedQuantity": "16.000",
+      "POHeaderId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "POLineId": "c9fb4765-b19f-5ec1-8a3d-d0f24739eefb",
+      "ReceivedQuantity": "8.000",
+      "RequisitionHeaderId": "4697d813-1f72-5bef-b71c-53bcbc80df8e",
+      "RequisitionLineId": "8b9297f6-d20a-542d-9f50-1484f7a1bf33",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "RL",
+      "UnitPrice": "38.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/c9fb4765-b19f-5ec1-8a3d-d0f24739eefb",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-16T09:00:00.000Z",
+      "ItemDescription": "Sixteen-channel I/O controller",
+      "ItemNumber": "CTL-IO-16",
+      "LastUpdateDate": "2026-03-26T11:00:00.000Z",
+      "LineAmount": "3472.00",
+      "LineAmountMinor": 347200,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "7.000",
+      "OpenQuantity": "7.000",
+      "OrderedQuantity": "14.000",
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "POLineId": "cf7d433f-d3af-5482-957d-d829a6b34e47",
+      "ReceivedQuantity": "7.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "d145a0cd-cd98-59dc-a305-b9f42562c577",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "248.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/cf7d433f-d3af-5482-957d-d829a6b34e47",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-23T10:00:00.000Z",
+      "ItemDescription": "A-section industrial drive belt",
+      "ItemNumber": "BLT-A42",
+      "LastUpdateDate": "2026-04-02T11:00:00.000Z",
+      "LineAmount": "101.10",
+      "LineAmountMinor": 10110,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "3.000",
+      "OpenQuantity": "3.000",
+      "OrderedQuantity": "6.000",
+      "POHeaderId": "ceca2783-7770-5f5d-993d-207638ae0e3a",
+      "POLineId": "e04a4750-7da9-52ab-9758-52c02c361d02",
+      "ReceivedQuantity": "3.000",
+      "RequisitionHeaderId": "37eb56f6-1b6c-5529-9eda-bd92c87da9ad",
+      "RequisitionLineId": "82e8abe6-d1cc-5fd1-b9ca-e12645b3f1a7",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "EA",
+      "UnitPrice": "16.85",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/e04a4750-7da9-52ab-9758-52c02c361d02",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-03-13T09:00:00.000Z",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-03-13T09:00:00.000Z",
+      "LineAmount": "684.50",
+      "LineAmountMinor": 68450,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "37.000",
+      "OrderedQuantity": "37.000",
+      "POHeaderId": "46786848-04a5-5d26-9b28-c4d2aec42508",
+      "POLineId": "ea1d8bd4-1e72-5bdc-bafe-c04307559811",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "c6b82920-77f8-5b44-a1f6-05fc22021a15",
+      "RequisitionLineId": "b35131ff-1db2-5e8a-a2b4-d65ef3d3747b",
+      "ReturnedQuantity": "0.000",
+      "Status": "Draft",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/ea1d8bd4-1e72-5bdc-bafe-c04307559811",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-24T11:00:00.000Z",
+      "ItemDescription": "Pleated intake air filter",
+      "ItemNumber": "FLT-AIR-18",
+      "LastUpdateDate": "2026-04-03T11:00:00.000Z",
+      "LineAmount": "274.50",
+      "LineAmountMinor": 27450,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "10.000",
+      "OpenQuantity": "0.000",
+      "OrderedQuantity": "10.000",
+      "POHeaderId": "6903cd7b-4b93-5b95-9d8e-f91aaeeedfd1",
+      "POLineId": "ef894b2b-f227-593e-8bf5-20b8bfc85e26",
+      "ReceivedQuantity": "10.000",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "5d9c6da5-4b48-50e1-ada6-5f97e7d75d3f",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed",
+      "UOMCode": "EA",
+      "UnitPrice": "27.45",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/ef894b2b-f227-593e-8bf5-20b8bfc85e26",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "MRO",
+      "CreationDate": "2026-03-16T09:00:00.000Z",
+      "ItemDescription": "Food-grade equipment lubricant",
+      "ItemNumber": "LUB-FG-4",
+      "LastUpdateDate": "2026-03-26T11:00:00.000Z",
+      "LineAmount": "2648.00",
+      "LineAmountMinor": 264800,
+      "LineNumber": 3,
+      "NetReceivedQuantity": "10.000",
+      "OpenQuantity": "10.000",
+      "OrderedQuantity": "20.000",
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "POLineId": "f48207ff-6e2a-5f07-b6a7-649c6d14367e",
+      "ReceivedQuantity": "10.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "1a27edf0-6984-5676-b1f4-22520cca464f",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "CA",
+      "UnitPrice": "132.40",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/f48207ff-6e2a-5f07-b6a7-649c6d14367e",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-22T09:00:00.000Z",
+      "ItemDescription": "Sixteen-channel I/O controller",
+      "ItemNumber": "CTL-IO-16",
+      "LastUpdateDate": "2026-03-22T09:00:00.000Z",
+      "LineAmount": "2480.00",
+      "LineAmountMinor": 248000,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "10.000",
+      "OrderedQuantity": "10.000",
+      "POHeaderId": "1907c986-b7a3-5869-9c20-3ba1bf6a27ce",
+      "POLineId": "f53c676a-9e7a-516a-bf87-290e63207328",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "4f7b8a11-ae5e-52ed-8d2c-3b06cf498962",
+      "RequisitionLineId": "d145a0cd-cd98-59dc-a305-b9f42562c577",
+      "ReturnedQuantity": "0.000",
+      "Status": "Canceled",
+      "UOMCode": "EA",
+      "UnitPrice": "248.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/f53c676a-9e7a-516a-bf87-290e63207328",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-20T10:00:00.000Z",
+      "ItemDescription": "High-visibility safety vest",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-04-04T09:00:00.000Z",
+      "LineAmount": "228.80",
+      "LineAmountMinor": 22880,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "8.000",
+      "OpenQuantity": "8.000",
+      "OrderedQuantity": "16.000",
+      "POHeaderId": "8e81e0db-65d2-5082-b3b5-8c8bd64a23fe",
+      "POLineId": "ff4a04b4-88e3-572c-999c-2d4210bf3dca",
+      "ReceivedQuantity": "8.000",
+      "RequisitionHeaderId": "7a40f76b-9a39-5ae9-8b63-33d644bf1330",
+      "RequisitionLineId": "2e6e1929-228f-557b-8dd4-deb4f78c8795",
+      "ReturnedQuantity": "0.000",
+      "Status": "Closed for Receiving",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines/ff4a04b4-88e3-572c-999c-2d4210bf3dca",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 32,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrderLines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

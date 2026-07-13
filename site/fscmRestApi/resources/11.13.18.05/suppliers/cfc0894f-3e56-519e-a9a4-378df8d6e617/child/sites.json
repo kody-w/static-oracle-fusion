@@ -1,0 +1,40 @@
+{
+  "count": 1,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "619 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-17T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-17T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10011-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "cfc0894f-3e56-519e-a9a4-378df8d6e617",
+      "SupplierName": "Alpine Pallet Studio",
+      "SupplierNumber": "SUP-10011",
+      "SupplierSiteId": "cb0a0aba-c6a7-5ced-ad50-4a799394225a",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/cfc0894f-3e56-519e-a9a4-378df8d6e617/child/sites/cb0a0aba-c6a7-5ced-ad50-4a799394225a",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 1,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/cfc0894f-3e56-519e-a9a4-378df8d6e617/child/sites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

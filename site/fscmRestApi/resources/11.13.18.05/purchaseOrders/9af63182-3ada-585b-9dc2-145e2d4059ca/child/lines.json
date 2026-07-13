@@ -1,0 +1,76 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "ELECTRICAL",
+      "CreationDate": "2026-03-19T09:00:00.000Z",
+      "ItemDescription": "Shielded control cable, 100 ft",
+      "ItemNumber": "CBL-SH-100",
+      "LastUpdateDate": "2026-03-29T11:00:00.000Z",
+      "LineAmount": "2499.00",
+      "LineAmountMinor": 249900,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "10.500",
+      "OpenQuantity": "10.500",
+      "OrderedQuantity": "21.000",
+      "POHeaderId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "POLineId": "12231d54-a54d-5279-83d7-a890eb520986",
+      "ReceivedQuantity": "10.500",
+      "RequisitionHeaderId": "4697d813-1f72-5bef-b71c-53bcbc80df8e",
+      "RequisitionLineId": "129925fd-8271-576f-9a2b-e0652ef0bd43",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "RL",
+      "UnitPrice": "119.00",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/9af63182-3ada-585b-9dc2-145e2d4059ca/child/lines/12231d54-a54d-5279-83d7-a890eb520986",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "PACKAGING",
+      "CreationDate": "2026-03-19T09:00:00.000Z",
+      "ItemDescription": "Thermal transfer labels, 4 inch",
+      "ItemNumber": "LBL-THM-4",
+      "LastUpdateDate": "2026-03-29T11:00:00.000Z",
+      "LineAmount": "611.20",
+      "LineAmountMinor": 61120,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "8.000",
+      "OpenQuantity": "8.000",
+      "OrderedQuantity": "16.000",
+      "POHeaderId": "9af63182-3ada-585b-9dc2-145e2d4059ca",
+      "POLineId": "c9fb4765-b19f-5ec1-8a3d-d0f24739eefb",
+      "ReceivedQuantity": "8.000",
+      "RequisitionHeaderId": "4697d813-1f72-5bef-b71c-53bcbc80df8e",
+      "RequisitionLineId": "8b9297f6-d20a-542d-9f50-1484f7a1bf33",
+      "ReturnedQuantity": "0.000",
+      "Status": "Open",
+      "UOMCode": "RL",
+      "UnitPrice": "38.20",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/9af63182-3ada-585b-9dc2-145e2d4059ca/child/lines/c9fb4765-b19f-5ec1-8a3d-d0f24739eefb",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/9af63182-3ada-585b-9dc2-145e2d4059ca/child/lines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

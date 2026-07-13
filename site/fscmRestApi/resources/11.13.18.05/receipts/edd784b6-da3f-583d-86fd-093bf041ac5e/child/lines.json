@@ -1,0 +1,68 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CreationDate": "2026-03-27T11:00:00.000Z",
+      "DeliverToLocationId": "97aae5d4-dbb9-50d0-9594-252d7a498dd1",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "ItemNumber": "PAL-STD-48",
+      "LastUpdateDate": "2026-03-27T11:00:00.000Z",
+      "LineNumber": 2,
+      "NetQuantity": "18.000",
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "9f6d77ba-6bcd-5b79-863e-1c3960b491f4",
+      "ReceiptHeaderId": "edd784b6-da3f-583d-86fd-093bf041ac5e",
+      "ReceiptLineId": "508f4b5f-356e-50ce-acd9-d1f27f8f6cf6",
+      "ReceivedQuantity": "18.000",
+      "ReturnedQuantity": "0.000",
+      "ScheduleId": "e788b98e-3bf8-5633-b4d6-4b3acc6e7b16",
+      "Status": "Received",
+      "UOMCode": "EA",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/edd784b6-da3f-583d-86fd-093bf041ac5e/child/lines/508f4b5f-356e-50ce-acd9-d1f27f8f6cf6",
+          "kind": "item",
+          "name": "receiptLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CreationDate": "2026-03-27T11:00:00.000Z",
+      "DeliverToLocationId": "97aae5d4-dbb9-50d0-9594-252d7a498dd1",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "ItemNumber": "LUB-FG-4",
+      "LastUpdateDate": "2026-03-27T11:00:00.000Z",
+      "LineNumber": 1,
+      "NetQuantity": "15.500",
+      "POHeaderId": "9b024b38-cced-5e00-a8ca-aacda1c1b424",
+      "POLineId": "0cfa90d5-a959-502f-8028-1ac093a3d5ad",
+      "ReceiptHeaderId": "edd784b6-da3f-583d-86fd-093bf041ac5e",
+      "ReceiptLineId": "a7438533-464f-5134-bd9a-783b08c0edf2",
+      "ReceivedQuantity": "15.500",
+      "ReturnedQuantity": "0.000",
+      "ScheduleId": "2b7fd9fe-9b5f-5db7-b0d3-83a1e1dfcf29",
+      "Status": "Received",
+      "UOMCode": "CA",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/edd784b6-da3f-583d-86fd-093bf041ac5e/child/lines/a7438533-464f-5134-bd9a-783b08c0edf2",
+          "kind": "item",
+          "name": "receiptLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/receipts/edd784b6-da3f-583d-86fd-093bf041ac5e/child/lines",
+      "kind": "collection",
+      "name": "receiptLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

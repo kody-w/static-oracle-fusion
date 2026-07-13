@@ -1,0 +1,23 @@
+# Static Procurement Cloud Lab
+
+Independent deterministic compatibility simulator targeting a limited Oracle Fusion Cloud
+Procurement REST API subset. Not affiliated with or endorsed by Oracle. All tenant data is synthetic.
+
+Canonical fictional tenant: https://erp.meridiangrove.example
+Runtime base: /fscmRestApi/resources/11.13.18.05/
+Static boundary: committed collection and child .json files, GET only
+Runtime boundary: injected createProcurementTwin/createTwin ESM, extensionless paths
+
+Primary references:
+- README.md
+- API.md
+- DATA_MODEL.md
+- BUSINESS_RULES.md
+- SCENARIOS.md
+- LIMITATIONS.md
+- SECURITY.md
+- data/schema.json
+- registry.json
+
+Use data/schema.json as the exact local contract. Do not infer full Oracle behavior. Invoices are
+read-only. Persona switching is simulation, not authorization. No live Fusion trial was available.

@@ -1,0 +1,64 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "614 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-13T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-13T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10007-WEST",
+      "Status": "Active",
+      "SupplierId": "ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+      "SupplierName": "Granite Orbit Bearings",
+      "SupplierNumber": "SUP-10007",
+      "SupplierSiteId": "09b73431-dd52-5664-ade7-17d5431c9e25",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5/child/sites/09b73431-dd52-5664-ade7-17d5431c9e25",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "613 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-13T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-13T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Meridian Grove Corporate",
+      "ProcurementBUId": "7bbff8bc-0066-5dc3-8391-ba96086c10e5",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10007-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+      "SupplierName": "Granite Orbit Bearings",
+      "SupplierNumber": "SUP-10007",
+      "SupplierSiteId": "cd259e87-3f3a-54f5-8772-c5462e0bd289",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5/child/sites/cd259e87-3f3a-54f5-8772-c5462e0bd289",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5/child/sites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

@@ -1,0 +1,186 @@
+{
+  "count": 10,
+  "hasMore": false,
+  "items": [
+    {
+      "ActiveFlag": true,
+      "Address": "202 Example Assembly Rd, Columbus, OH 43215",
+      "DeliverToLocationId": "032a7ee5-41b7-58ed-945c-8abdc039b4eb",
+      "InventoryOrganization": "Ohio Assembly Inventory",
+      "InventoryOrganizationId": "37937676-478f-5134-b39a-82d817ac5488",
+      "LocationCode": "OH-DOCK-B",
+      "LocationName": "Ohio Receiving Dock B",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/032a7ee5-41b7-58ed-945c-8abdc039b4eb",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "300 Example Timber Ave, Portland, OR 97204",
+      "DeliverToLocationId": "448bf069-87f0-55d6-954c-352323bbfd6b",
+      "InventoryOrganization": "Oregon Components Inventory",
+      "InventoryOrganizationId": "9bc0a4ff-e240-563a-9ba6-7dda18cef9a0",
+      "LocationCode": "OR-DOCK",
+      "LocationName": "Oregon Receiving Dock",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/448bf069-87f0-55d6-954c-352323bbfd6b",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "500 Example Basin Blvd, Reno, NV 89501",
+      "DeliverToLocationId": "6d252821-1a9a-5980-af7c-a8030968b2f1",
+      "InventoryOrganization": "Nevada Distribution Inventory",
+      "InventoryOrganizationId": "eda60a66-8e8b-5fd7-ae5a-7672b61f5709",
+      "LocationCode": "NV-DOCK",
+      "LocationName": "Nevada Receiving Dock",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/6d252821-1a9a-5980-af7c-a8030968b2f1",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "200 Example Assembly Rd, Columbus, OH 43215",
+      "DeliverToLocationId": "73da603d-6276-54fa-8c7e-ae0c14d46493",
+      "InventoryOrganization": "Ohio Assembly Inventory",
+      "InventoryOrganizationId": "37937676-478f-5134-b39a-82d817ac5488",
+      "LocationCode": "OH-DOCK-A",
+      "LocationName": "Ohio Receiving Dock A",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/73da603d-6276-54fa-8c7e-ae0c14d46493",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "400 Example Market St, Austin, TX 78701",
+      "DeliverToLocationId": "88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+      "InventoryOrganization": "Texas Consumer Inventory",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "LocationCode": "TX-DOCK",
+      "LocationName": "Texas Receiving Dock",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/88d44b5e-0547-5b8a-94fc-250f8a15a5c1",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "502 Example Basin Blvd, Reno, NV 89501",
+      "DeliverToLocationId": "8cae38f5-8c1c-5388-a11c-90f8ee587e2f",
+      "InventoryOrganization": "Nevada Distribution Inventory",
+      "InventoryOrganizationId": "eda60a66-8e8b-5fd7-ae5a-7672b61f5709",
+      "LocationCode": "NV-WH",
+      "LocationName": "Nevada Finished Goods Warehouse",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/8cae38f5-8c1c-5388-a11c-90f8ee587e2f",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "402 Example Market St, Austin, TX 78701",
+      "DeliverToLocationId": "97aae5d4-dbb9-50d0-9594-252d7a498dd1",
+      "InventoryOrganization": "Texas Consumer Inventory",
+      "InventoryOrganizationId": "189c3bbe-8e03-5288-8c40-7d4a0959b8a5",
+      "LocationCode": "TX-LINE",
+      "LocationName": "Texas Packaging Line",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/97aae5d4-dbb9-50d0-9594-252d7a498dd1",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "204 Example Assembly Rd, Columbus, OH 43215",
+      "DeliverToLocationId": "abffaba5-8c61-586f-916f-8737b7fd2f63",
+      "InventoryOrganization": "Ohio Assembly Inventory",
+      "InventoryOrganizationId": "37937676-478f-5134-b39a-82d817ac5488",
+      "LocationCode": "OH-TOOL",
+      "LocationName": "Ohio Tool Crib",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/abffaba5-8c61-586f-916f-8737b7fd2f63",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "100 Example Foundry Way, Columbus, OH 43215",
+      "DeliverToLocationId": "ccf6c98f-1c62-541b-af53-ff91ac52bd76",
+      "InventoryOrganization": "Nevada Distribution Inventory",
+      "InventoryOrganizationId": "eda60a66-8e8b-5fd7-ae5a-7672b61f5709",
+      "LocationCode": "HQ-OFFICE",
+      "LocationName": "Corporate Procurement Office",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/ccf6c98f-1c62-541b-af53-ff91ac52bd76",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "ActiveFlag": true,
+      "Address": "302 Example Timber Ave, Portland, OR 97204",
+      "DeliverToLocationId": "dfde7c44-280f-5f44-80a2-88d918598797",
+      "InventoryOrganization": "Oregon Components Inventory",
+      "InventoryOrganizationId": "9bc0a4ff-e240-563a-9ba6-7dda18cef9a0",
+      "LocationCode": "OR-LAB",
+      "LocationName": "Oregon Materials Lab",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations/dfde7c44-280f-5f44-80a2-88d918598797",
+          "kind": "item",
+          "name": "deliverToLocations",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 10,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/deliverToLocations",
+      "kind": "collection",
+      "name": "deliverToLocations",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

@@ -1,0 +1,256 @@
+{
+  "count": 12,
+  "hasMore": false,
+  "items": [
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-18T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "service@copperglade.example",
+      "LastUpdateDate": "2025-12-18T09:00:00.000Z",
+      "Phone": "+1-202-555-0122",
+      "Status": "Active",
+      "Supplier": "Copper Glade MRO",
+      "SupplierId": "033a41a1-a9bf-5c7d-8723-1c06577a529a",
+      "SupplierNumber": "SUP-10012",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/033a41a1-a9bf-5c7d-8723-1c06577a529a",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-14T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "orders@willowgauge.example",
+      "LastUpdateDate": "2025-12-14T09:00:00.000Z",
+      "Phone": "+1-202-555-0118",
+      "Status": "Active",
+      "Supplier": "Willow Gauge Instruments",
+      "SupplierId": "1b8bd0f2-f243-5e73-88c7-465589a327ea",
+      "SupplierNumber": "SUP-10008",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/1b8bd0f2-f243-5e73-88c7-465589a327ea",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-11T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "service@emberridgesafety.example",
+      "LastUpdateDate": "2025-12-11T09:00:00.000Z",
+      "Phone": "+1-202-555-0115",
+      "Status": "Active",
+      "Supplier": "Ember Ridge Safety",
+      "SupplierId": "2fc5e065-1173-577d-b29c-38130828ba67",
+      "SupplierNumber": "SUP-10005",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/2fc5e065-1173-577d-b29c-38130828ba67",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-10T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "fulfillment@silverfernpack.example",
+      "LastUpdateDate": "2025-12-10T09:00:00.000Z",
+      "Phone": "+1-202-555-0114",
+      "Status": "Active",
+      "Supplier": "Silver Fern Packaging",
+      "SupplierId": "567ec713-b4f2-5db5-b128-a5decab82913",
+      "SupplierNumber": "SUP-10004",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/567ec713-b4f2-5db5-b128-a5decab82913",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-12T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "orders@harborlattice.example",
+      "LastUpdateDate": "2025-12-12T09:00:00.000Z",
+      "Phone": "+1-202-555-0116",
+      "Status": "Active",
+      "Supplier": "Harbor Lattice Electronics",
+      "SupplierId": "80fe6063-bf7a-52bc-b679-1f0adaea46ee",
+      "SupplierNumber": "SUP-10006",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/80fe6063-bf7a-52bc-b679-1f0adaea46ee",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-07T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "orders@bluecairn.example",
+      "LastUpdateDate": "2025-12-07T09:00:00.000Z",
+      "Phone": "+1-202-555-0111",
+      "Status": "Active",
+      "Supplier": "Blue Cairn Industrial Supply",
+      "SupplierId": "8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+      "SupplierNumber": "SUP-10001",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/8c9e3b8e-c531-578d-adb4-a84eae0bf165",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-08T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "sales@cedararc.example",
+      "LastUpdateDate": "2025-12-08T09:00:00.000Z",
+      "Phone": "+1-202-555-0112",
+      "Status": "Active",
+      "Supplier": "Cedar Arc Components",
+      "SupplierId": "9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+      "SupplierNumber": "SUP-10002",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/9dcc2ed8-0915-5c9d-b55c-4fb1bedf632f",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-13T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "sales@graniteorbit.example",
+      "LastUpdateDate": "2025-12-13T09:00:00.000Z",
+      "Phone": "+1-202-555-0117",
+      "Status": "Active",
+      "Supplier": "Granite Orbit Bearings",
+      "SupplierId": "ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+      "SupplierNumber": "SUP-10007",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/ba3aba1a-f826-56e5-95e5-7c9eae7e3dc5",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-15T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "service@redwoodprocess.example",
+      "LastUpdateDate": "2025-12-15T09:00:00.000Z",
+      "Phone": "+1-202-555-0119",
+      "Status": "Active",
+      "Supplier": "Redwood Process Controls",
+      "SupplierId": "bb50cf34-21d9-51a4-9ac0-82f26c4928a3",
+      "SupplierNumber": "SUP-10009",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/bb50cf34-21d9-51a4-9ac0-82f26c4928a3",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-16T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "sales@prairiecircuit.example",
+      "LastUpdateDate": "2025-12-16T09:00:00.000Z",
+      "Phone": "+1-202-555-0120",
+      "Status": "Active",
+      "Supplier": "Prairie Circuit Cooperative",
+      "SupplierId": "bd69a398-ca62-5c29-8cd4-4fe94160c59f",
+      "SupplierNumber": "SUP-10010",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/bd69a398-ca62-5c29-8cd4-4fe94160c59f",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-17T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "orders@alpinepallet.example",
+      "LastUpdateDate": "2025-12-17T09:00:00.000Z",
+      "Phone": "+1-202-555-0121",
+      "Status": "Active",
+      "Supplier": "Alpine Pallet Studio",
+      "SupplierId": "cfc0894f-3e56-519e-a9a4-378df8d6e617",
+      "SupplierNumber": "SUP-10011",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/cfc0894f-3e56-519e-a9a4-378df8d6e617",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CountryCode": "US",
+      "CreationDate": "2025-12-09T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "Email": "orders@northstarfastener.example",
+      "LastUpdateDate": "2025-12-09T09:00:00.000Z",
+      "Phone": "+1-202-555-0113",
+      "Status": "Active",
+      "Supplier": "Northstar Fastener Works",
+      "SupplierId": "ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+      "SupplierNumber": "SUP-10003",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/ed72770c-1611-5f0e-9ddc-b49b2fc8a429",
+          "kind": "item",
+          "name": "suppliers",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 12,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers",
+      "kind": "collection",
+      "name": "suppliers",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

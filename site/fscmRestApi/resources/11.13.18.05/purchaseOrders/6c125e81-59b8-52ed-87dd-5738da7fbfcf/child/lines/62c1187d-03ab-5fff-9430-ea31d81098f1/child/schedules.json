@@ -1,0 +1,40 @@
+{
+  "count": 1,
+  "hasMore": false,
+  "items": [
+    {
+      "CreationDate": "2026-03-16T09:00:00.000Z",
+      "DeliverToLocationId": "73da603d-6276-54fa-8c7e-ae0c14d46493",
+      "InventoryOrganizationId": "37937676-478f-5134-b39a-82d817ac5488",
+      "LastUpdateDate": "2026-03-26T11:00:00.000Z",
+      "NeedByDate": "2026-04-27T09:00:00.000Z",
+      "OpenQuantity": "8.500",
+      "POHeaderId": "6c125e81-59b8-52ed-87dd-5738da7fbfcf",
+      "POLineId": "62c1187d-03ab-5fff-9430-ea31d81098f1",
+      "Quantity": "17.000",
+      "ReceivedQuantity": "8.500",
+      "ReturnedQuantity": "0.000",
+      "ScheduleId": "a320b3df-8d43-52fa-b85a-8f2d655459b8",
+      "ShipmentNumber": 1,
+      "Status": "Open",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/6c125e81-59b8-52ed-87dd-5738da7fbfcf/child/lines/62c1187d-03ab-5fff-9430-ea31d81098f1/child/schedules/a320b3df-8d43-52fa-b85a-8f2d655459b8",
+          "kind": "item",
+          "name": "purchaseOrderSchedules",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 1,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/6c125e81-59b8-52ed-87dd-5738da7fbfcf/child/lines/62c1187d-03ab-5fff-9430-ea31d81098f1/child/schedules",
+      "kind": "collection",
+      "name": "purchaseOrderSchedules",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

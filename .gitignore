@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.build-stage/
+.pytest_cache/
+.test-work/
+.DS_Store

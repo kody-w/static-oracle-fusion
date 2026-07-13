@@ -1,0 +1,76 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "CategoryCode": "SAFETY",
+      "CreationDate": "2026-03-13T09:00:00.000Z",
+      "ItemDescription": "High-visibility safety vest",
+      "ItemNumber": "PPE-VEST-HV",
+      "LastUpdateDate": "2026-03-13T09:00:00.000Z",
+      "LineAmount": "457.60",
+      "LineAmountMinor": 45760,
+      "LineNumber": 1,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "32.000",
+      "OrderedQuantity": "32.000",
+      "POHeaderId": "46786848-04a5-5d26-9b28-c4d2aec42508",
+      "POLineId": "58b7dbe4-9b37-59e4-bd7b-3e99f764c9ab",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "c6b82920-77f8-5b44-a1f6-05fc22021a15",
+      "RequisitionLineId": "3cd35aed-a150-584e-a53b-557a981372d0",
+      "ReturnedQuantity": "0.000",
+      "Status": "Draft",
+      "UOMCode": "EA",
+      "UnitPrice": "14.30",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/46786848-04a5-5d26-9b28-c4d2aec42508/child/lines/58b7dbe4-9b37-59e4-bd7b-3e99f764c9ab",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "CategoryCode": "BEARINGS",
+      "CreationDate": "2026-03-13T09:00:00.000Z",
+      "ItemDescription": "Sealed radial bearing 6205",
+      "ItemNumber": "BRG-6205",
+      "LastUpdateDate": "2026-03-13T09:00:00.000Z",
+      "LineAmount": "684.50",
+      "LineAmountMinor": 68450,
+      "LineNumber": 2,
+      "NetReceivedQuantity": "0.000",
+      "OpenQuantity": "37.000",
+      "OrderedQuantity": "37.000",
+      "POHeaderId": "46786848-04a5-5d26-9b28-c4d2aec42508",
+      "POLineId": "ea1d8bd4-1e72-5bdc-bafe-c04307559811",
+      "ReceivedQuantity": "0.000",
+      "RequisitionHeaderId": "c6b82920-77f8-5b44-a1f6-05fc22021a15",
+      "RequisitionLineId": "b35131ff-1db2-5e8a-a2b4-d65ef3d3747b",
+      "ReturnedQuantity": "0.000",
+      "Status": "Draft",
+      "UOMCode": "EA",
+      "UnitPrice": "18.50",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/46786848-04a5-5d26-9b28-c4d2aec42508/child/lines/ea1d8bd4-1e72-5bdc-bafe-c04307559811",
+          "kind": "item",
+          "name": "purchaseOrderLines",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/purchaseOrders/46786848-04a5-5d26-9b28-c4d2aec42508/child/lines",
+      "kind": "collection",
+      "name": "purchaseOrderLines",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Static Procurement Cloud Lab",
+  "short_name": "Procurement Lab",
+  "description": "Independent deterministic procurement REST compatibility simulator.",
+  "start_url": "./#/overview",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f5",
+  "theme_color": "#173f3a",
+  "lang": "en-US"
+}

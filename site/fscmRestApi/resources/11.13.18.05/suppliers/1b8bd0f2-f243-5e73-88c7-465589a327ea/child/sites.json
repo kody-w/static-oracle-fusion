@@ -1,0 +1,64 @@
+{
+  "count": 2,
+  "hasMore": false,
+  "items": [
+    {
+      "Address": "616 Example Supplier Lane, Fixture City, OR 00000",
+      "CreationDate": "2025-12-14T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-14T09:00:00.000Z",
+      "PaySiteFlag": false,
+      "ProcurementBU": "Consumer Products",
+      "ProcurementBUId": "e2f9d13e-9fbd-5909-9290-bff62c1219ac",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10008-WEST",
+      "Status": "Active",
+      "SupplierId": "1b8bd0f2-f243-5e73-88c7-465589a327ea",
+      "SupplierName": "Willow Gauge Instruments",
+      "SupplierNumber": "SUP-10008",
+      "SupplierSiteId": "201c263c-85a7-597f-9846-d9be422e856c",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/1b8bd0f2-f243-5e73-88c7-465589a327ea/child/sites/201c263c-85a7-597f-9846-d9be422e856c",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    },
+    {
+      "Address": "615 Example Supplier Lane, Fixture City, OH 00000",
+      "CreationDate": "2025-12-14T09:00:00.000Z",
+      "CurrencyCode": "USD",
+      "LastUpdateDate": "2025-12-14T09:00:00.000Z",
+      "PaySiteFlag": true,
+      "ProcurementBU": "Industrial Systems",
+      "ProcurementBUId": "8fcdd88f-079b-59f2-a311-4b44ed044f13",
+      "PurchasingSiteFlag": true,
+      "SiteCode": "SUP-10008-PRIMARY",
+      "Status": "Active",
+      "SupplierId": "1b8bd0f2-f243-5e73-88c7-465589a327ea",
+      "SupplierName": "Willow Gauge Instruments",
+      "SupplierNumber": "SUP-10008",
+      "SupplierSiteId": "502d6be2-cda7-5fa9-a78f-08d682fc315f",
+      "links": [
+        {
+          "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/1b8bd0f2-f243-5e73-88c7-465589a327ea/child/sites/502d6be2-cda7-5fa9-a78f-08d682fc315f",
+          "kind": "item",
+          "name": "supplierSites",
+          "rel": "self"
+        }
+      ]
+    }
+  ],
+  "limit": 2,
+  "links": [
+    {
+      "href": "https://erp.meridiangrove.example/fscmRestApi/resources/11.13.18.05/suppliers/1b8bd0f2-f243-5e73-88c7-465589a327ea/child/sites",
+      "kind": "collection",
+      "name": "supplierSites",
+      "rel": "self"
+    }
+  ],
+  "offset": 0
+}
